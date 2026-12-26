@@ -27,6 +27,3 @@ workflows:
     artifacts:
       - build/ios/iphoneos/Runner.app
       - build/ios/archive/Runner.xcarchive
-    publishing:
-      email:
-        disable: true
