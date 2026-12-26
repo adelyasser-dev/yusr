@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wt_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:background="@drawable/widget_bg"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ورد النهاردة"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:textColor="@color/widget_gold_light"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/wt_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:textColor="@color/widget_muted"
+            android:textSize="9sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:id="@+id/wt_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:includeFontPadding="false"
+            android:text=""
+            android:textColor="@color/widget_gold"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/wt_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="3dp"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:textColor="@color/widget_muted"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <View android:id="@+id/wt_m0" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m4" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m5" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+        <View android:id="@+id/wt_m7" android:layout_width="0dp" android:layout_weight="1" android:layout_height="10dp" android:layout_marginStart="5dp" android:background="@drawable/widget_dot" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/wt_plan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:textColor="@color/widget_muted"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/wt_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ صفحة"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:textColor="@color/widget_on_gold"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:background="@drawable/add_pill"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/wt_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="6dp"
+        android:max="100"
+        android:progress="0" />
+</LinearLayout>

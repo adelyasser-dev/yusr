@@ -1,0 +1,103 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) { flutterVersionCode = '1' }
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) { flutterVersionName = '1.0' }
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withReader('UTF-8') { reader -> keystoreProperties.load(reader) }
+}
+
+android {
+    namespace "com.khatma.pro"
+    compileSdk flutter.compileSdkVersion
+    ndkVersion flutter.ndkVersion
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+
+    defaultConfig {
+        applicationId "com.khatma.pro"
+        minSdkVersion 21
+        targetSdkVersion flutter.targetSdkVersion
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+                storeFile file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+            }
+        }
+    }
+
+    if (!keystorePropertiesFile.exists()) {
+        throw new GradleException(
+            "android/key.properties مش موجود: بناء release لازم يتوقّع بمفتاح " +
+            "الإصدار عشان النسخة تتثبت فوق نسخة المستخدم. راجع KEYSTORE_SETUP.md. " +
+            "البناء اتوقف بدل ما يطلع APK موقّع بمفتاح debug.")
+    }
+
+    buildTypes {
+        release {
+            // arm64 بس: ده اللي بيتسلّم للمستخدم. من غير السطر ده الـ APK
+            // بيطلع بأربع معماريات (18 ميجا زيادة بلا فايدة).
+            ndk { abiFilters 'arm64-v8a' }
+            // موقّع بمفتاح الإصدار اللي في android/keystore (بياناته في android/key.properties).
+            // لو الملف مش موجود البناء بيقف بخطأ واضح: نسخة release موقّعة بمفتاح
+            // debug مش هتتركّب فوق نسخة المستخدم، فالسكوت هنا بيخرّب التحديث.
+            // لو عايز تصغير الحجم، رجّع minifyEnabled و shrinkResources لـ true
+            // (محتاج proguard-rules.pro يكون كامل ومتجرّب).
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            applicationIdSuffix ".debug"
+        }
+    }
+}
+
+flutter {
+    source '../..'
+}
+
+dependencies {
+    implementation project(':tasmee')
+
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+    // محرك تشغيل موديل التسميع (tajweed-v2) على الجهاز. الموديل نفسه مش
+    // مضمّن في الـAPK — بيتنزّل مرة واحدة من عند المستخدم (٢٣ ميجا).
+}

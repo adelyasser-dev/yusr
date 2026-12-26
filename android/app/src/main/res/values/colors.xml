@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان الودجتات في الوضع الفاتح. الكارت رملي دافي مش أبيض، عشان يبان
+         على خلفية بيضا من غير ما يبقى له إطار تقيل. -->
+    <color name="widget_card">#F2E8D4</color>
+    <color name="widget_stroke">#409C7622</color>
+    <color name="widget_gold">#9C7622</color>
+    <color name="widget_gold_light">#8A6415</color>
+    <color name="widget_text">#1F2A1E</color>
+    <color name="widget_muted">#5F6E5C</color>
+    <color name="widget_dim">#78846F</color>
+    <color name="widget_on_gold">#1B1A16</color>
+    <color name="widget_pill">#E4D6B8</color>
+    <color name="widget_track">#1F9C7622</color>
+    <color name="widget_warn">#8F5C0E</color>
+    <!-- ألوان ودجت شاشة القفل: نص فاتح فوق وولبر المستخدم، مع ظل يحميه على
+         الوولبر الفاتح. مفيش خلفية خالص. -->
+    <color name="lock_text">#FFFFFFFF</color>
+    <color name="lock_gold">#FFF0D08A</color>
+    <color name="lock_muted">#FFFFFFFF</color>
+    <!-- مسار الشريط: رمادي شفاف بيبان على وولبر فاتح وغامق. -->
+    <color name="lock_track">#59808080</color>
+</resources>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pt_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:background="@drawable/widget_bg"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="مواقيت الصلاة"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:textColor="@color/widget_gold_light"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pt_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:fontFamily="@font/ibm_plex_regular"
+            android:textColor="@color/widget_muted"
+            android:textSize="9sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:layout_marginTop="4dp">
+
+        <ImageView
+            android:id="@+id/pt_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginEnd="5dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/ic_prayer_sun"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            android:id="@+id/pt_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/amiri_quran"
+            android:includeFontPadding="false"
+            android:text="العصر"
+            android:textColor="@color/widget_gold"
+            android:textSize="26sp" />
+
+        <TextView
+            android:id="@+id/pt_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="4dp"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:text=""
+            android:textColor="@color/widget_muted"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:layout_marginTop="1dp">
+
+        <Chronometer
+            android:id="@+id/pt_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:format="%s"
+            android:includeFontPadding="false"
+            android:textColor="@color/widget_gold"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pt_static"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:includeFontPadding="false"
+            android:textColor="@color/widget_gold"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/pt_next"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="4dp"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:text=""
+            android:textColor="@color/widget_muted"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+
+        <TextView
+            android:id="@+id/pt_p0"
+            style="@style/PrayerChip"
+            android:layout_weight="1"
+            android:text="الفجر" />
+
+        <TextView
+            android:id="@+id/pt_p1"
+            style="@style/PrayerChip"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:text="الظهر" />
+
+        <TextView
+            android:id="@+id/pt_p2"
+            style="@style/PrayerChip"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:text="العصر" />
+
+        <TextView
+            android:id="@+id/pt_p3"
+            style="@style/PrayerChip"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:text="المغرب" />
+
+        <TextView
+            android:id="@+id/pt_p4"
+            style="@style/PrayerChip"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:text="العشاء" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/pt_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="6dp"
+        android:max="100"
+        android:progress="0" />
+</LinearLayout>

@@ -1,0 +1,112 @@
+{
+ "chapter": 27,
+ "file": "ar_028_Hisn_Almuslim_AlDuraihim.mp3 (chapter 27 in app numbering)",
+ "method": "Whisper small speech-to-text on the intact IslamHouse file, aligned to the app text; boundaries from the reader's own pauses between his 'ويقول' announcements. Included only if >=0.88 of the app's words are matched and the span holds no extra words. Not yet human-listened.",
+ "ranges": [
+  {
+   "itemId": "hisn/h-027/2",
+   "variant": "both",
+   "startMs": 76300,
+   "endMs": 167460,
+   "cover": 0.89
+  },
+  {
+   "itemId": "hisn/h-027/3",
+   "variant": "both",
+   "startMs": 170480,
+   "endMs": 211780,
+   "cover": 0.98
+  },
+  {
+   "itemId": "hisn/h-027/4",
+   "variant": "am",
+   "startMs": 226460,
+   "endMs": 238540,
+   "cover": 0.91
+  },
+  {
+   "itemId": "hisn/h-027/5",
+   "variant": "both",
+   "startMs": 251890,
+   "endMs": 278540,
+   "cover": 0.92
+  },
+  {
+   "itemId": "hisn/h-027/7",
+   "variant": "both",
+   "startMs": 308020,
+   "endMs": 319940,
+   "cover": 0.89
+  },
+  {
+   "itemId": "hisn/h-027/8",
+   "variant": "both",
+   "startMs": 321860,
+   "endMs": 354200,
+   "cover": 0.97
+  },
+  {
+   "itemId": "hisn/h-027/9",
+   "variant": "both",
+   "startMs": 356670,
+   "endMs": 366900,
+   "cover": 1.0
+  },
+  {
+   "itemId": "hisn/h-027/11",
+   "variant": "both",
+   "startMs": 407760,
+   "endMs": 436020,
+   "cover": 0.94
+  },
+  {
+   "itemId": "hisn/h-027/12",
+   "variant": "both",
+   "startMs": 439180,
+   "endMs": 452600,
+   "cover": 1.0
+  },
+  {
+   "itemId": "hisn/h-027/13",
+   "variant": "both",
+   "startMs": 456030,
+   "endMs": 469300,
+   "cover": 0.92
+  },
+  {
+   "itemId": "hisn/h-027/14",
+   "variant": "both",
+   "startMs": 471450,
+   "endMs": 486180,
+   "cover": 0.94
+  },
+  {
+   "itemId": "hisn/h-027/16",
+   "variant": "both",
+   "startMs": 512230,
+   "endMs": 534859,
+   "cover": 1.0
+  },
+  {
+   "itemId": "hisn/h-027/18",
+   "variant": "both",
+   "startMs": 546230,
+   "endMs": 563839,
+   "cover": 1.0
+  },
+  {
+   "itemId": "hisn/h-027/19",
+   "variant": "am",
+   "startMs": 567570,
+   "endMs": 581400,
+   "cover": 0.95
+  },
+  {
+   "itemId": "hisn/h-027/20",
+   "variant": "am",
+   "startMs": 584430,
+   "endMs": 599500,
+   "cover": 0.93
+  }
+ ]
+}

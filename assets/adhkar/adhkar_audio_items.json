@@ -1,0 +1,1518 @@
+{
+ "schema": "ADHKAR-AUDIO-ITEMS",
+ "schemaVersion": 1,
+ "reciter": "محمد جمعة",
+ "reciterEn": "Muhammad Jumah",
+ "publisher": "OpenDua — Human Development Fund",
+ "attribution": "Recitation by Muhammad Jumah for OpenDua",
+ "licence": "CC BY 4.0 (SPDX CC-BY-4.0). الاستخدام والتوزيع وإدماج الملفات داخل التطبيق أوفلاين مسموح بشرط ذكر المصدر ونص الرخصة مع رابطها، وبدون أي إيحاء بأن OpenDua أو Ihsan Labs أو HDF بتعتمد التطبيق.",
+ "licenceUrl": "https://opendua.org/licence/audio",
+ "itemUrl": "https://opendua.org/",
+ "audioVersion": "v0.0.3",
+ "totalBytes": 55567538,
+ "tracks": [
+  {
+   "itemId": "hisn/h-001/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-001.mp3",
+   "bytes": 160952,
+   "durationSec": 16.0
+  },
+  {
+   "itemId": "hisn/h-001/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-002.mp3",
+   "bytes": 494312,
+   "durationSec": 49.3
+  },
+  {
+   "itemId": "hisn/h-001/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-003.mp3",
+   "bytes": 130472,
+   "durationSec": 12.9
+  },
+  {
+   "itemId": "hisn/h-001/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-004.mp3",
+   "bytes": 3159272,
+   "durationSec": 315.8
+  },
+  {
+   "itemId": "hisn/h-002/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-005.mp3",
+   "bytes": 137912,
+   "durationSec": 13.7
+  },
+  {
+   "itemId": "hisn/h-003/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-006.mp3",
+   "bytes": 185912,
+   "durationSec": 18.5
+  },
+  {
+   "itemId": "hisn/h-004/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-007.mp3",
+   "bytes": 48872,
+   "durationSec": 4.8
+  },
+  {
+   "itemId": "hisn/h-004/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-008.mp3",
+   "bytes": 96392,
+   "durationSec": 9.5
+  },
+  {
+   "itemId": "hisn/h-005/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-009.mp3",
+   "bytes": 23432,
+   "durationSec": 2.2
+  },
+  {
+   "itemId": "hisn/h-006/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-010.mp3",
+   "bytes": 99752,
+   "durationSec": 9.9
+  },
+  {
+   "itemId": "hisn/h-007/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-011.mp3",
+   "bytes": 17432,
+   "durationSec": 1.6
+  },
+  {
+   "itemId": "hisn/h-008/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-009.mp3",
+   "bytes": 23432,
+   "durationSec": 2.2
+  },
+  {
+   "itemId": "hisn/h-009/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-013.mp3",
+   "bytes": 192392,
+   "durationSec": 19.1
+  },
+  {
+   "itemId": "hisn/h-009/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-014.mp3",
+   "bytes": 129032,
+   "durationSec": 12.8
+  },
+  {
+   "itemId": "hisn/h-009/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-015.mp3",
+   "bytes": 169112,
+   "durationSec": 16.8
+  },
+  {
+   "itemId": "hisn/h-010/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-016.mp3",
+   "bytes": 136952,
+   "durationSec": 13.6
+  },
+  {
+   "itemId": "hisn/h-010/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-017.mp3",
+   "bytes": 182792,
+   "durationSec": 18.2
+  },
+  {
+   "itemId": "hisn/h-011/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-018.mp3",
+   "bytes": 145112,
+   "durationSec": 14.4
+  },
+  {
+   "itemId": "hisn/h-012/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-019.mp3",
+   "bytes": 1338392,
+   "durationSec": 133.7
+  },
+  {
+   "itemId": "hisn/h-013/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-020.mp3",
+   "bytes": 315272,
+   "durationSec": 31.4
+  },
+  {
+   "itemId": "hisn/h-014/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-021.mp3",
+   "bytes": 227192,
+   "durationSec": 22.6
+  },
+  {
+   "itemId": "hisn/h-015/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-023.mp3",
+   "bytes": 347672,
+   "durationSec": 34.7
+  },
+  {
+   "itemId": "hisn/h-015/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-025.mp3",
+   "bytes": 286952,
+   "durationSec": 28.6
+  },
+  {
+   "itemId": "hisn/h-016/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-027.mp3",
+   "bytes": 250472,
+   "durationSec": 25.0
+  },
+  {
+   "itemId": "hisn/h-016/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-028.mp3",
+   "bytes": 161192,
+   "durationSec": 16.0
+  },
+  {
+   "itemId": "hisn/h-016/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-029.mp3",
+   "bytes": 1305032,
+   "durationSec": 130.4
+  },
+  {
+   "itemId": "hisn/h-016/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-030.mp3",
+   "bytes": 502472,
+   "durationSec": 50.1
+  },
+  {
+   "itemId": "hisn/h-016/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-031.mp3",
+   "bytes": 466472,
+   "durationSec": 46.5
+  },
+  {
+   "itemId": "hisn/h-017/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-033.mp3",
+   "bytes": 39032,
+   "durationSec": 3.8
+  },
+  {
+   "itemId": "hisn/h-017/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-034.mp3",
+   "bytes": 104072,
+   "durationSec": 10.3
+  },
+  {
+   "itemId": "hisn/h-017/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-035.mp3",
+   "bytes": 75512,
+   "durationSec": 7.4
+  },
+  {
+   "itemId": "hisn/h-017/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-036.mp3",
+   "bytes": 220712,
+   "durationSec": 22.0
+  },
+  {
+   "itemId": "hisn/h-017/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-037.mp3",
+   "bytes": 141272,
+   "durationSec": 14.0
+  },
+  {
+   "itemId": "hisn/h-018/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-038.mp3",
+   "bytes": 41672,
+   "durationSec": 4.1
+  },
+  {
+   "itemId": "hisn/h-018/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-039.mp3",
+   "bytes": 114152,
+   "durationSec": 11.3
+  },
+  {
+   "itemId": "hisn/h-018/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-040.mp3",
+   "bytes": 430952,
+   "durationSec": 43.0
+  },
+  {
+   "itemId": "hisn/h-019/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-041.mp3",
+   "bytes": 37352,
+   "durationSec": 3.6
+  },
+  {
+   "itemId": "hisn/h-019/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-034.mp3",
+   "bytes": 104072,
+   "durationSec": 10.3
+  },
+  {
+   "itemId": "hisn/h-019/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-035.mp3",
+   "bytes": 75512,
+   "durationSec": 7.4
+  },
+  {
+   "itemId": "hisn/h-019/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-044.mp3",
+   "bytes": 292952,
+   "durationSec": 29.2
+  },
+  {
+   "itemId": "hisn/h-019/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-037.mp3",
+   "bytes": 141272,
+   "durationSec": 14.0
+  },
+  {
+   "itemId": "hisn/h-019/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-046.mp3",
+   "bytes": 138872,
+   "durationSec": 13.8
+  },
+  {
+   "itemId": "hisn/h-019/7",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-047.mp3",
+   "bytes": 233672,
+   "durationSec": 23.3
+  },
+  {
+   "itemId": "hisn/h-020/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-048.mp3",
+   "bytes": 37832,
+   "durationSec": 3.7
+  },
+  {
+   "itemId": "hisn/h-020/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-049.mp3",
+   "bytes": 140072,
+   "durationSec": 13.9
+  },
+  {
+   "itemId": "hisn/h-021/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-050.mp3",
+   "bytes": 253352,
+   "durationSec": 25.2
+  },
+  {
+   "itemId": "hisn/h-021/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-051.mp3",
+   "bytes": 229112,
+   "durationSec": 22.8
+  },
+  {
+   "itemId": "hisn/h-022/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-052.mp3",
+   "bytes": 431912,
+   "durationSec": 43.1
+  },
+  {
+   "itemId": "hisn/h-023/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-053.mp3",
+   "bytes": 645752,
+   "durationSec": 64.5
+  },
+  {
+   "itemId": "hisn/h-023/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-054.mp3",
+   "bytes": 385832,
+   "durationSec": 38.5
+  },
+  {
+   "itemId": "hisn/h-024/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-055.mp3",
+   "bytes": 272312,
+   "durationSec": 27.1
+  },
+  {
+   "itemId": "hisn/h-024/10",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-064.mp3",
+   "bytes": 468872,
+   "durationSec": 46.8
+  },
+  {
+   "itemId": "hisn/h-024/11",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-065.mp3",
+   "bytes": 248792,
+   "durationSec": 24.8
+  },
+  {
+   "itemId": "hisn/h-024/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-056.mp3",
+   "bytes": 256712,
+   "durationSec": 25.6
+  },
+  {
+   "itemId": "hisn/h-024/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-057.mp3",
+   "bytes": 234632,
+   "durationSec": 23.4
+  },
+  {
+   "itemId": "hisn/h-024/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-058.mp3",
+   "bytes": 287432,
+   "durationSec": 28.6
+  },
+  {
+   "itemId": "hisn/h-024/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-059.mp3",
+   "bytes": 97112,
+   "durationSec": 9.6
+  },
+  {
+   "itemId": "hisn/h-024/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-060.mp3",
+   "bytes": 235592,
+   "durationSec": 23.5
+  },
+  {
+   "itemId": "hisn/h-024/7",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-061.mp3",
+   "bytes": 120632,
+   "durationSec": 12.0
+  },
+  {
+   "itemId": "hisn/h-024/8",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-062.mp3",
+   "bytes": 899672,
+   "durationSec": 89.9
+  },
+  {
+   "itemId": "hisn/h-024/9",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-063.mp3",
+   "bytes": 339032,
+   "durationSec": 33.8
+  },
+  {
+   "itemId": "hisn/h-025/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-066.mp3",
+   "bytes": 228152,
+   "durationSec": 22.7
+  },
+  {
+   "itemId": "hisn/h-025/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-067.mp3",
+   "bytes": 328232,
+   "durationSec": 32.7
+  },
+  {
+   "itemId": "hisn/h-025/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-068.mp3",
+   "bytes": 574712,
+   "durationSec": 57.4
+  },
+  {
+   "itemId": "hisn/h-025/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-070.mp3",
+   "bytes": 891992,
+   "durationSec": 89.1
+  },
+  {
+   "itemId": "hisn/h-025/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-071.mp3",
+   "bytes": 647912,
+   "durationSec": 64.7
+  },
+  {
+   "itemId": "hisn/h-025/7",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-072.mp3",
+   "bytes": 233192,
+   "durationSec": 23.2
+  },
+  {
+   "itemId": "hisn/h-025/8",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-073.mp3",
+   "bytes": 183992,
+   "durationSec": 18.3
+  },
+  {
+   "itemId": "hisn/h-027/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-075.mp3",
+   "bytes": 838232,
+   "durationSec": 83.7
+  },
+  {
+   "itemId": "hisn/h-027/10",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-084.mp3",
+   "bytes": 721112,
+   "durationSec": 72.0
+  },
+  {
+   "itemId": "hisn/h-027/11",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-085.mp3",
+   "bytes": 365432,
+   "durationSec": 36.4
+  },
+  {
+   "itemId": "hisn/h-027/12",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-086.mp3",
+   "bytes": 162872,
+   "durationSec": 16.2
+  },
+  {
+   "itemId": "hisn/h-027/13",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-087.mp3",
+   "bytes": 171752,
+   "durationSec": 17.1
+  },
+  {
+   "itemId": "hisn/h-027/14",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-088.mp3",
+   "bytes": 242552,
+   "durationSec": 24.1
+  },
+  {
+   "itemId": "hisn/h-027/15",
+   "variant": "am",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-089-1.mp3",
+   "bytes": 377194,
+   "durationSec": 37.6
+  },
+  {
+   "itemId": "hisn/h-027/15",
+   "variant": "pm",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-089-2.mp3",
+   "bytes": 361834,
+   "durationSec": 36.1
+  },
+  {
+   "itemId": "hisn/h-027/16",
+   "variant": "am",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-090-1.mp3",
+   "bytes": 466954,
+   "durationSec": 46.6
+  },
+  {
+   "itemId": "hisn/h-027/16",
+   "variant": "pm",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-090-2.mp3",
+   "bytes": 462634,
+   "durationSec": 46.2
+  },
+  {
+   "itemId": "hisn/h-027/17",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-091.mp3",
+   "bytes": 35912,
+   "durationSec": 3.5
+  },
+  {
+   "itemId": "hisn/h-027/18",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-092.mp3",
+   "bytes": 182072,
+   "durationSec": 18.1
+  },
+  {
+   "itemId": "hisn/h-027/19",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-093.mp3",
+   "bytes": 182072,
+   "durationSec": 18.1
+  },
+  {
+   "itemId": "hisn/h-027/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-076.mp3",
+   "bytes": 921752,
+   "durationSec": 92.1
+  },
+  {
+   "itemId": "hisn/h-027/20",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-094.mp3",
+   "bytes": 179432,
+   "durationSec": 17.9
+  },
+  {
+   "itemId": "hisn/h-027/21",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-073.mp3",
+   "bytes": 183992,
+   "durationSec": 18.3
+  },
+  {
+   "itemId": "hisn/h-027/22",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-096.mp3",
+   "bytes": 65192,
+   "durationSec": 6.4
+  },
+  {
+   "itemId": "hisn/h-027/23",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-097.mp3",
+   "bytes": 87992,
+   "durationSec": 8.7
+  },
+  {
+   "itemId": "hisn/h-027/24",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-098.mp3",
+   "bytes": 92792,
+   "durationSec": 9.2
+  },
+  {
+   "itemId": "hisn/h-027/3",
+   "variant": "am",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-077-1.mp3",
+   "bytes": 781594,
+   "durationSec": 78.0
+  },
+  {
+   "itemId": "hisn/h-027/3",
+   "variant": "pm",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-077-2.mp3",
+   "bytes": 833434,
+   "durationSec": 83.3
+  },
+  {
+   "itemId": "hisn/h-027/4",
+   "variant": "am",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-078-1.mp3",
+   "bytes": 190714,
+   "durationSec": 19.0
+  },
+  {
+   "itemId": "hisn/h-027/4",
+   "variant": "pm",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-078-2.mp3",
+   "bytes": 215194,
+   "durationSec": 21.4
+  },
+  {
+   "itemId": "hisn/h-027/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-079.mp3",
+   "bytes": 497432,
+   "durationSec": 49.6
+  },
+  {
+   "itemId": "hisn/h-027/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-080-1.mp3",
+   "bytes": 417754,
+   "durationSec": 41.7
+  },
+  {
+   "itemId": "hisn/h-027/7",
+   "variant": "am",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-081-1.mp3",
+   "bytes": 226474,
+   "durationSec": 22.6
+  },
+  {
+   "itemId": "hisn/h-027/7",
+   "variant": "pm",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-081-2.mp3",
+   "bytes": 198394,
+   "durationSec": 19.7
+  },
+  {
+   "itemId": "hisn/h-027/8",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-082.mp3",
+   "bytes": 532232,
+   "durationSec": 53.1
+  },
+  {
+   "itemId": "hisn/h-027/9",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-083.mp3",
+   "bytes": 140072,
+   "durationSec": 13.9
+  },
+  {
+   "itemId": "hisn/h-028/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-076.mp3",
+   "bytes": 921752,
+   "durationSec": 92.1
+  },
+  {
+   "itemId": "hisn/h-028/10",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-108.mp3",
+   "bytes": 178952,
+   "durationSec": 17.8
+  },
+  {
+   "itemId": "hisn/h-028/11",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-085.mp3",
+   "bytes": 365432,
+   "durationSec": 36.4
+  },
+  {
+   "itemId": "hisn/h-028/13",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-111.mp3",
+   "bytes": 381032,
+   "durationSec": 38.0
+  },
+  {
+   "itemId": "hisn/h-028/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-071.mp3",
+   "bytes": 647912,
+   "durationSec": 64.7
+  },
+  {
+   "itemId": "hisn/h-028/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-101.mp3",
+   "bytes": 1189592,
+   "durationSec": 118.9
+  },
+  {
+   "itemId": "hisn/h-028/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-102.mp3",
+   "bytes": 263192,
+   "durationSec": 26.2
+  },
+  {
+   "itemId": "hisn/h-028/5",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-103.mp3",
+   "bytes": 346952,
+   "durationSec": 34.6
+  },
+  {
+   "itemId": "hisn/h-028/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-104.mp3",
+   "bytes": 64472,
+   "durationSec": 6.4
+  },
+  {
+   "itemId": "hisn/h-028/7",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-105.mp3",
+   "bytes": 57992,
+   "durationSec": 5.7
+  },
+  {
+   "itemId": "hisn/h-028/9",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-107.mp3",
+   "bytes": 625832,
+   "durationSec": 62.5
+  },
+  {
+   "itemId": "hisn/h-029/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-112.mp3",
+   "bytes": 204872,
+   "durationSec": 20.4
+  },
+  {
+   "itemId": "hisn/h-030/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-113.mp3",
+   "bytes": 217832,
+   "durationSec": 21.7
+  },
+  {
+   "itemId": "hisn/h-032/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-116.mp3",
+   "bytes": 477032,
+   "durationSec": 47.6
+  },
+  {
+   "itemId": "hisn/h-032/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-047.mp3",
+   "bytes": 233672,
+   "durationSec": 23.3
+  },
+  {
+   "itemId": "hisn/h-032/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-118.mp3",
+   "bytes": 475592,
+   "durationSec": 47.5
+  },
+  {
+   "itemId": "hisn/h-033/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-119.mp3",
+   "bytes": 97592,
+   "durationSec": 9.7
+  },
+  {
+   "itemId": "hisn/h-034/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-120.mp3",
+   "bytes": 623192,
+   "durationSec": 62.2
+  },
+  {
+   "itemId": "hisn/h-034/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-121.mp3",
+   "bytes": 204152,
+   "durationSec": 20.3
+  },
+  {
+   "itemId": "hisn/h-035/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-122.mp3",
+   "bytes": 345272,
+   "durationSec": 34.4
+  },
+  {
+   "itemId": "hisn/h-035/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-123.mp3",
+   "bytes": 199352,
+   "durationSec": 19.8
+  },
+  {
+   "itemId": "hisn/h-035/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-124.mp3",
+   "bytes": 140072,
+   "durationSec": 13.9
+  },
+  {
+   "itemId": "hisn/h-035/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-125.mp3",
+   "bytes": 93752,
+   "durationSec": 9.3
+  },
+  {
+   "itemId": "hisn/h-036/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-126.mp3",
+   "bytes": 133592,
+   "durationSec": 13.3
+  },
+  {
+   "itemId": "hisn/h-036/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-127.mp3",
+   "bytes": 139832,
+   "durationSec": 13.9
+  },
+  {
+   "itemId": "hisn/h-036/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-128.mp3",
+   "bytes": 41672,
+   "durationSec": 4.1
+  },
+  {
+   "itemId": "hisn/h-037/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-129.mp3",
+   "bytes": 465992,
+   "durationSec": 46.5
+  },
+  {
+   "itemId": "hisn/h-037/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-130.mp3",
+   "bytes": 610472,
+   "durationSec": 60.9
+  },
+  {
+   "itemId": "hisn/h-038/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-131.mp3",
+   "bytes": 224072,
+   "durationSec": 22.3
+  },
+  {
+   "itemId": "hisn/h-039/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-132.mp3",
+   "bytes": 59912,
+   "durationSec": 5.9
+  },
+  {
+   "itemId": "hisn/h-040/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-134.mp3",
+   "bytes": 45992,
+   "durationSec": 4.5
+  },
+  {
+   "itemId": "hisn/h-041/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-136.mp3",
+   "bytes": 145112,
+   "durationSec": 14.4
+  },
+  {
+   "itemId": "hisn/h-041/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-121.mp3",
+   "bytes": 204152,
+   "durationSec": 20.3
+  },
+  {
+   "itemId": "hisn/h-042/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-138.mp3",
+   "bytes": 55592,
+   "durationSec": 5.5
+  },
+  {
+   "itemId": "hisn/h-043/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-139.mp3",
+   "bytes": 135512,
+   "durationSec": 13.5
+  },
+  {
+   "itemId": "hisn/h-046/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-144.mp3",
+   "bytes": 45512,
+   "durationSec": 4.5
+  },
+  {
+   "itemId": "hisn/h-048/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-146.mp3",
+   "bytes": 198392,
+   "durationSec": 19.7
+  },
+  {
+   "itemId": "hisn/h-049/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-147.mp3",
+   "bytes": 67592,
+   "durationSec": 6.6
+  },
+  {
+   "itemId": "hisn/h-049/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-148.mp3",
+   "bytes": 55085,
+   "durationSec": 5.4
+  },
+  {
+   "itemId": "hisn/h-051/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-150.mp3",
+   "bytes": 106232,
+   "durationSec": 10.5
+  },
+  {
+   "itemId": "hisn/h-051/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-151.mp3",
+   "bytes": 115592,
+   "durationSec": 11.5
+  },
+  {
+   "itemId": "hisn/h-051/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-152.mp3",
+   "bytes": 403112,
+   "durationSec": 40.2
+  },
+  {
+   "itemId": "hisn/h-052/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-153.mp3",
+   "bytes": 56072,
+   "durationSec": 5.5
+  },
+  {
+   "itemId": "hisn/h-053/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-154.mp3",
+   "bytes": 199832,
+   "durationSec": 19.9
+  },
+  {
+   "itemId": "hisn/h-055/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-156.mp3",
+   "bytes": 584552,
+   "durationSec": 58.4
+  },
+  {
+   "itemId": "hisn/h-055/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-157.mp3",
+   "bytes": 501512,
+   "durationSec": 50.1
+  },
+  {
+   "itemId": "hisn/h-055/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-158.mp3",
+   "bytes": 298472,
+   "durationSec": 29.7
+  },
+  {
+   "itemId": "hisn/h-055/4",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-159.mp3",
+   "bytes": 268952,
+   "durationSec": 26.8
+  },
+  {
+   "itemId": "hisn/h-056/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-161.mp3",
+   "bytes": 80312,
+   "durationSec": 7.9
+  },
+  {
+   "itemId": "hisn/h-058/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-163.mp3",
+   "bytes": 54392,
+   "durationSec": 5.3
+  },
+  {
+   "itemId": "hisn/h-059/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-164.mp3",
+   "bytes": 59672,
+   "durationSec": 5.9
+  },
+  {
+   "itemId": "hisn/h-060/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-165.mp3",
+   "bytes": 420392,
+   "durationSec": 41.9
+  },
+  {
+   "itemId": "hisn/h-061/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-166.mp3",
+   "bytes": 129272,
+   "durationSec": 12.8
+  },
+  {
+   "itemId": "hisn/h-061/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-167.mp3",
+   "bytes": 210872,
+   "durationSec": 21.0
+  },
+  {
+   "itemId": "hisn/h-062/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-168.mp3",
+   "bytes": 106232,
+   "durationSec": 10.5
+  },
+  {
+   "itemId": "hisn/h-063/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-169.mp3",
+   "bytes": 207512,
+   "durationSec": 20.6
+  },
+  {
+   "itemId": "hisn/h-063/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-170.mp3",
+   "bytes": 109832,
+   "durationSec": 10.9
+  },
+  {
+   "itemId": "hisn/h-063/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-171.mp3",
+   "bytes": 124232,
+   "durationSec": 12.3
+  },
+  {
+   "itemId": "hisn/h-064/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-172.mp3",
+   "bytes": 52232,
+   "durationSec": 5.1
+  },
+  {
+   "itemId": "hisn/h-065/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-173.mp3",
+   "bytes": 49112,
+   "durationSec": 4.8
+  },
+  {
+   "itemId": "hisn/h-066/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-174.mp3",
+   "bytes": 227192,
+   "durationSec": 22.6
+  },
+  {
+   "itemId": "hisn/h-067/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-175.mp3",
+   "bytes": 270152,
+   "durationSec": 26.9
+  },
+  {
+   "itemId": "hisn/h-068/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-176.mp3",
+   "bytes": 138632,
+   "durationSec": 13.8
+  },
+  {
+   "itemId": "hisn/h-068/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-177.mp3",
+   "bytes": 116552,
+   "durationSec": 11.5
+  },
+  {
+   "itemId": "hisn/h-070/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-180.mp3",
+   "bytes": 149432,
+   "durationSec": 14.9
+  },
+  {
+   "itemId": "hisn/h-070/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-181.mp3",
+   "bytes": 218072,
+   "durationSec": 21.7
+  },
+  {
+   "itemId": "hisn/h-071/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-182.mp3",
+   "bytes": 97832,
+   "durationSec": 9.7
+  },
+  {
+   "itemId": "hisn/h-072/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-183.mp3",
+   "bytes": 106712,
+   "durationSec": 10.6
+  },
+  {
+   "itemId": "hisn/h-073/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-184.mp3",
+   "bytes": 186392,
+   "durationSec": 18.5
+  },
+  {
+   "itemId": "hisn/h-075/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-186.mp3",
+   "bytes": 50312,
+   "durationSec": 4.9
+  },
+  {
+   "itemId": "hisn/h-076/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-187.mp3",
+   "bytes": 208952,
+   "durationSec": 20.8
+  },
+  {
+   "itemId": "hisn/h-078/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-188-3.mp3",
+   "bytes": 49807,
+   "durationSec": 4.9
+  },
+  {
+   "itemId": "hisn/h-079/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-190.mp3",
+   "bytes": 106712,
+   "durationSec": 10.6
+  },
+  {
+   "itemId": "hisn/h-080/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-191.mp3",
+   "bytes": 155432,
+   "durationSec": 15.4
+  },
+  {
+   "itemId": "hisn/h-081/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-192.mp3",
+   "bytes": 159512,
+   "durationSec": 15.8
+  },
+  {
+   "itemId": "hisn/h-082/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-138.mp3",
+   "bytes": 55592,
+   "durationSec": 5.5
+  },
+  {
+   "itemId": "hisn/h-083/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-194.mp3",
+   "bytes": 168152,
+   "durationSec": 16.7
+  },
+  {
+   "itemId": "hisn/h-084/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-195.mp3",
+   "bytes": 116792,
+   "durationSec": 11.6
+  },
+  {
+   "itemId": "hisn/h-085/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-015.mp3",
+   "bytes": 169112,
+   "durationSec": 16.8
+  },
+  {
+   "itemId": "hisn/h-086/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-197.mp3",
+   "bytes": 10472,
+   "durationSec": 1.0
+  },
+  {
+   "itemId": "hisn/h-087/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-198.mp3",
+   "bytes": 32792,
+   "durationSec": 3.2
+  },
+  {
+   "itemId": "hisn/h-089/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-200.mp3",
+   "bytes": 42392,
+   "durationSec": 4.2
+  },
+  {
+   "itemId": "hisn/h-090/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-201.mp3",
+   "bytes": 54632,
+   "durationSec": 5.4
+  },
+  {
+   "itemId": "hisn/h-091/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-202.mp3",
+   "bytes": 118952,
+   "durationSec": 11.8
+  },
+  {
+   "itemId": "hisn/h-092/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-203.mp3",
+   "bytes": 153512,
+   "durationSec": 15.3
+  },
+  {
+   "itemId": "hisn/h-093/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-204.mp3",
+   "bytes": 34952,
+   "durationSec": 3.4
+  },
+  {
+   "itemId": "hisn/h-094/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-205.mp3",
+   "bytes": 133832,
+   "durationSec": 13.3
+  },
+  {
+   "itemId": "hisn/h-095/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-206.mp3",
+   "bytes": 573752,
+   "durationSec": 57.3
+  },
+  {
+   "itemId": "hisn/h-097/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-208.mp3",
+   "bytes": 461672,
+   "durationSec": 46.1
+  },
+  {
+   "itemId": "hisn/h-098/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-209.mp3",
+   "bytes": 301832,
+   "durationSec": 30.1
+  },
+  {
+   "itemId": "hisn/h-099/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-009.mp3",
+   "bytes": 23432,
+   "durationSec": 2.2
+  },
+  {
+   "itemId": "hisn/h-100/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-211.mp3",
+   "bytes": 67592,
+   "durationSec": 6.7
+  },
+  {
+   "itemId": "hisn/h-101/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-212.mp3",
+   "bytes": 87512,
+   "durationSec": 8.6
+  },
+  {
+   "itemId": "hisn/h-101/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-213.mp3",
+   "bytes": 123032,
+   "durationSec": 12.2
+  },
+  {
+   "itemId": "hisn/h-103/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-215.mp3",
+   "bytes": 235112,
+   "durationSec": 23.4
+  },
+  {
+   "itemId": "hisn/h-104/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-097.mp3",
+   "bytes": 87992,
+   "durationSec": 8.7
+  },
+  {
+   "itemId": "hisn/h-105/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-217.mp3",
+   "bytes": 464072,
+   "durationSec": 46.3
+  },
+  {
+   "itemId": "hisn/h-109/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-227.mp3",
+   "bytes": 16232,
+   "durationSec": 1.5
+  },
+  {
+   "itemId": "hisn/h-112/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-230.mp3",
+   "bytes": 138392,
+   "durationSec": 13.7
+  },
+  {
+   "itemId": "hisn/h-113/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-231.mp3",
+   "bytes": 88952,
+   "durationSec": 8.8
+  },
+  {
+   "itemId": "hisn/h-114/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-232.mp3",
+   "bytes": 197192,
+   "durationSec": 19.6
+  },
+  {
+   "itemId": "hisn/h-115/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-233.mp3",
+   "bytes": 206312,
+   "durationSec": 20.5
+  },
+  {
+   "itemId": "hisn/h-117/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-235.mp3",
+   "bytes": 144392,
+   "durationSec": 14.3
+  },
+  {
+   "itemId": "hisn/h-119/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-237.mp3",
+   "bytes": 166232,
+   "durationSec": 16.5
+  },
+  {
+   "itemId": "hisn/h-122/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-069.mp3",
+   "bytes": 277112,
+   "durationSec": 27.6
+  },
+  {
+   "itemId": "hisn/h-122/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-106.mp3",
+   "bytes": 95432,
+   "durationSec": 9.5
+  },
+  {
+   "itemId": "hisn/h-124/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-243.mp3",
+   "bytes": 110552,
+   "durationSec": 11.0
+  },
+  {
+   "itemId": "hisn/h-126/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-153.mp3",
+   "bytes": 56072,
+   "durationSec": 5.5
+  },
+  {
+   "itemId": "hisn/h-127/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-246.mp3",
+   "bytes": 121112,
+   "durationSec": 12.0
+  },
+  {
+   "itemId": "hisn/h-128/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-247.mp3",
+   "bytes": 683672,
+   "durationSec": 68.3
+  },
+  {
+   "itemId": "hisn/h-129/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-250.mp3",
+   "bytes": 153272,
+   "durationSec": 15.2
+  },
+  {
+   "itemId": "hisn/h-130/1",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-091.mp3",
+   "bytes": 35912,
+   "durationSec": 3.5
+  },
+  {
+   "itemId": "hisn/h-130/10",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-263.mp3",
+   "bytes": 92312,
+   "durationSec": 9.1
+  },
+  {
+   "itemId": "hisn/h-130/2",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-255.mp3",
+   "bytes": 182072,
+   "durationSec": 18.1
+  },
+  {
+   "itemId": "hisn/h-130/3",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-256.mp3",
+   "bytes": 75512,
+   "durationSec": 7.5
+  },
+  {
+   "itemId": "hisn/h-130/6",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-259.mp3",
+   "bytes": 52712,
+   "durationSec": 5.2
+  },
+  {
+   "itemId": "hisn/h-130/7",
+   "variant": "both",
+   "url": "https://audio.opendua.org/hisn/v0.0.3/OD-022.mp3",
+   "bytes": 59192,
+   "durationSec": 5.8
+  }
+ ],
+ "sequencesVerified": false,
+ "sequencesVerifiedNote": "التشغيل الكامل للصباح أو المساء بيظهر بس لما كل ملف في التبويب يتأكد إن كلامه مطابق للنص المعروض كلمة بكلمة. لحد دلوقتي التأكد تعريف صوتي (تفريغ آلي) مش مطابقة كاملة، فالعلم ده false والزرار مخفي.",
+ "enabledNote": "حزمة واحدة بصوت محمد جمعة، لكل ذكر ملفه من OpenDua. الذكر اللي مالوش تسجيل مطابق بيفضل ساكت.",
+ "heldCount": 98,
+ "heldNote": "ملفات موقوفة مؤقتًا: نصها مطابق بعد شيل ملاحظة العدد بس، أو محتاجة سماع بشري. مش متاحة في التطبيق."
+}

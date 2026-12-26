@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ودجت شاشة القفل: خلفية شفافة تمامًا فوق وولبر المستخدم.
+     مفيش أي صندوق أو كارت. النص بيتقري على وولبر فاتح أو غامق بظل خفيف
+     تحت الحروف (مش بلوك خلفية). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lw_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:gravity="center_vertical"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/lw_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ibm_plex_bold"
+        android:textColor="@color/lock_text"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:shadowColor="#D9000000"
+        android:shadowDx="0"
+        android:shadowDy="1.5"
+        android:shadowRadius="10" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layoutDirection="rtl"
+        android:gravity="center_vertical"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:id="@+id/lw_next"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/ibm_plex_bold"
+            android:textColor="@color/lock_text"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:shadowColor="#D9000000"
+            android:shadowDx="0"
+            android:shadowDy="1.5"
+            android:shadowRadius="10" />
+
+        <Chronometer
+            android:id="@+id/lw_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_regular"
+            android:textColor="@color/lock_text"
+            android:textSize="15sp"
+            android:shadowColor="#D9000000"
+            android:shadowDx="0"
+            android:shadowDy="1.5"
+            android:shadowRadius="10" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/lw_wird"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:fontFamily="@font/ibm_plex_regular"
+        android:textColor="@color/lock_muted"
+        android:textSize="13sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:shadowColor="#D9000000"
+        android:shadowDx="0"
+        android:shadowDy="1.5"
+        android:shadowRadius="10" />
+
+    <ProgressBar
+        android:id="@+id/lw_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="5dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="@color/lock_gold"
+        android:progressBackgroundTint="@color/lock_track" />
+</LinearLayout>

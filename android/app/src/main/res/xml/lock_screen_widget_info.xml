@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- widgetCategory بيقول للنظام إن الودجت ده ينفع على شاشة القفل كمان.
+     الأجهزة اللي مفيهاش ودجتات شاشة قفل بتتجاهله وبيبقى ودجت شاشة رئيسية عادي. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="90dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_lock_screen"
+    android:previewLayout="@layout/widget_lock_screen"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="keyguard|home_screen"
+    android:description="@string/lock_widget_description" />

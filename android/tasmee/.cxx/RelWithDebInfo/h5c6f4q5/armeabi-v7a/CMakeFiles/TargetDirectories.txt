@@ -1,0 +1,3 @@
+/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/armeabi-v7a/CMakeFiles/tasmee.dir
+/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/armeabi-v7a/CMakeFiles/edit_cache.dir
+/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/armeabi-v7a/CMakeFiles/rebuild_cache.dir

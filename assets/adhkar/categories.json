@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "note": "تجميع فصول حصن المسلم بالفئات. الملف ده بتاعنا مش منقول من الكتاب، فدمج فئتين أو تسميتها من جديد تغيير هنا وبس. رقم الفصل = ترتيبه في الكتاب (الطبعة ٤٢).",
+  "variantLabels": {
+    "am": "صباح",
+    "pm": "مساء"
+  },
+  "categories": [
+    {
+      "id": "morning",
+      "title": "الصباح",
+      "chapters": [
+        27
+      ],
+      "variant": "am",
+      "variants": [
+        "am",
+        "pm"
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "المساء",
+      "chapters": [
+        27
+      ],
+      "variant": "pm",
+      "variants": [
+        "am",
+        "pm"
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": "النوم والاستيقاظ",
+      "chapters": [
+        1,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "prayer",
+      "title": "الصلاة",
+      "chapters": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "after-prayer",
+      "title": "بعد الصلاة",
+      "chapters": [
+        25
+      ]
+    },
+    {
+      "id": "sadness",
+      "title": "الهم والحزن والكرب",
+      "chapters": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        82,
+        92,
+        94,
+        126,
+        128
+      ]
+    },
+    {
+      "id": "illness",
+      "title": "المرض والموت",
+      "chapters": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        124
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "chapters": [
+        95,
+        96,
+        97,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "id": "food",
+      "title": "الطعام والصيام",
+      "chapters": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "id": "home",
+      "title": "المنزل واللباس",
+      "chapters": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "wudu",
+      "title": "الخلاء والوضوء والمسجد",
+      "chapters": [
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "rain",
+      "title": "المطر والريح",
+      "chapters": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "id": "hajj",
+      "title": "الحج والعمرة",
+      "chapters": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ]
+    },
+    {
+      "id": "marriage",
+      "title": "الزواج",
+      "chapters": [
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "id": "istighfar",
+      "title": "الاستغفار والتسبيح",
+      "chapters": [
+        129,
+        130,
+        131
+      ]
+    },
+    {
+      "id": "general",
+      "title": "أذكار عامة",
+      "chapters": [
+        47,
+        48,
+        67,
+        77,
+        78,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        93,
+        98,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        122,
+        123,
+        125,
+        127,
+        132
+      ]
+    }
+  ],
+  "wird": {
+    "note": "ورد اليوم. الستة الأولى عليهم تنبيه، والستة اللي بعدهم بيتعدّوا من غير تنبيه. مفيش حاجة هنا «واجب» — دي سنن مؤكدة، والواجب في الصلاة نفسها. الصلاة على النبي عددها من نص الكتاب نفسه (فصل ١٠٧)؛ لحد ما الملف الحقيقي يوصل مفيش هدف محدد، فبتتعدّ عدّ مفتوح.",
+    "items": [
+      {
+        "id": "morning",
+        "title": "أذكار الصباح",
+        "chapters": [
+          27
+        ],
+        "variant": "am",
+        "notify": true,
+        "kind": "daily",
+        "anchor": "fajr",
+        "offsetMinutes": 15
+      },
+      {
+        "id": "evening",
+        "title": "أذكار المساء",
+        "chapters": [
+          27
+        ],
+        "variant": "pm",
+        "notify": true,
+        "kind": "daily",
+        "anchor": "asr",
+        "offsetMinutes": 15
+      },
+      {
+        "id": "sleep",
+        "title": "أذكار النوم",
+        "chapters": [
+          28
+        ],
+        "notify": true,
+        "kind": "daily",
+        "anchor": "isha",
+        "offsetMinutes": 20
+      },
+      {
+        "id": "waking",
+        "title": "أذكار الاستيقاظ",
+        "chapters": [
+          1
+        ],
+        "notify": true,
+        "kind": "daily",
+        "anchor": "fajr",
+        "offsetMinutes": 0
+      },
+      {
+        "id": "after-prayer",
+        "title": "أذكار بعد الصلاة",
+        "chapters": [
+          25
+        ],
+        "notify": true,
+        "kind": "per-prayer",
+        "anchor": "prayer",
+        "offsetMinutes": 5
+      },
+      {
+        "id": "salawat",
+        "title": "الصلاة على النبي",
+        "chapters": [
+          107
+        ],
+        "notify": true,
+        "kind": "daily",
+        "anchor": "fajr",
+        "offsetMinutes": 15,
+        "tally": true
+      },
+      {
+        "id": "wudu",
+        "title": "الوضوء قبل وبعد",
+        "chapters": [
+          8,
+          9
+        ],
+        "notify": false,
+        "kind": "per-occurrence"
+      },
+      {
+        "id": "mosque",
+        "title": "دخول المسجد والخروج منه",
+        "chapters": [
+          13,
+          14
+        ],
+        "notify": false,
+        "kind": "per-occurrence"
+      },
+      {
+        "id": "home",
+        "title": "دخول المنزل والخروج منه",
+        "chapters": [
+          10,
+          11
+        ],
+        "notify": false,
+        "kind": "per-occurrence"
+      },
+      {
+        "id": "toilet",
+        "title": "دخول الخلاء والخروج منه",
+        "chapters": [
+          6,
+          7
+        ],
+        "notify": false,
+        "kind": "per-occurrence"
+      },
+      {
+        "id": "witr",
+        "title": "الوتر",
+        "chapters": [
+          32,
+          33
+        ],
+        "notify": false,
+        "kind": "daily"
+      },
+      {
+        "id": "istighfar",
+        "title": "الاستغفار والتوبة",
+        "chapters": [
+          129
+        ],
+        "notify": false,
+        "kind": "daily",
+        "tally": true
+      }
+    ]
+  }
+}

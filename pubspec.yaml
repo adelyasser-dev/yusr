@@ -1,0 +1,124 @@
+name: khatma_pro
+description: "يَسِر — متابعة ختم القرآن: مصحف كامل ومواقيت وأذكار تعمل بدون إنترنت، مع فحص تحديث اختياري"
+publish_to: 'none'
+version: 1.13.39+128
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage
+  shared_preferences: ^2.3.2
+
+  # Notifications
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # Share & export
+  share_plus: ^9.0.0
+  path_provider: ^2.1.4
+  # اختيار ملف النسخة الاحتياطية من الجهاز (بدون إنترنت)
+  file_picker: ^8.0.7
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.4.2
+  url_launcher: ^6.3.0
+  # حساب مواقيت الصلاة على الجهاز بطرق الحساب المعتمدة (بدون إنترنت)
+  adhan_dart: ^2.0.2
+  geolocator: ^12.0.0
+  # بوصلة القبلة: قراءة الحسّاسات على الجهاز
+  sensors_plus: ^6.1.2
+  flutter_timezone: ^5.1.1
+  just_audio: ^0.9.44
+  audio_session: ^0.1.25
+  pointycastle: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/reminder_audio/
+    - assets/adhkar/
+    - assets/adhkar_fixture/
+    # assets/images/ مقصود إنه مش هنا: الصور دي بتتقرأ وقت البناء بس
+    # (أيقونة المشغّل وشاشة البداية)، ومحدش بيحمّلها وقت التشغيل.
+    # ضمّها في الـAPK كان بيزوّد ~3.6 ميجا من غير أي فايدة.
+    - assets/quran/
+    # التفسير: ملف لكل سورة لكل طبعة، عشان الشاشة تحمّل سورة واحدة بس في
+    # الذاكرة. الـAPK بيضغطها لوحده، فمفيش داعي نضغطها إحنا.
+    - assets/tafsir/editions.json
+    - assets/tafsir/moyassar/
+    - assets/tafsir/mokhtasar/
+    # أسباب النزول (الواحدي) — ملف لكل سورة زي التفاسير.
+    - assets/tafsir/asbab/
+    # الحديث: فهرس رياص الصالحين + ملف لكل باب (تحميل كسول) + الأربعين
+    # النووية. النص كله ~1.1 ميجا، والأبكيه بيضغطه.
+    - assets/hadith/
+    - assets/hadith/riyad/
+    # تراخيص المكوّنات المفتوحة (محرّك التسميع وموديله)
+    - assets/legal/
+
+  # الخطوط مضمّنة داخل التطبيق — لا يتم تحميل أي خط من الإنترنت وقت التشغيل.
+  fonts:
+    # خط الواجهة: IBM Plex Sans Arabic بوزنين (400/700)، مقصوص على الحروف المستخدمة
+    - family: IBMPlexSansArabic
+      fonts:
+        - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+    # خط المصحف (Amiri Quran) — الرسم العثماني كامل بعلاماته
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
+    # خط عارف رقعة — عنوان الشهادة واسم صاحب الختمة، زي شهادات المكتب.
+    # الرخصة: OFL — assets/fonts/OFL-ArefRuqaa.txt
+    - family: ArefRuqaa
+      fonts:
+        - asset: assets/fonts/ArefRuqaa-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ArefRuqaa-Bold.ttf
+          weight: 700
+    # خط مجمع الملك فهد (KFGQPC HAFS Uthmanic) — الرسم العثماني للمصحف.
+    # الرخصة: استخدام وتوزيع مجاناً، ومن غير تعديل أو قصّ.
+    - family: KFGQPC
+      fonts:
+        - asset: assets/fonts/KFGQPC-Hafs-Uthmanic.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "assets/images/android_background.png"
+  adaptive_icon_foreground: "assets/images/android_foreground.png"
+  adaptive_icon_monochrome: "assets/images/android_monochrome.png"
+  min_sdk_android: 21
+  web:
+    generate: false
+
+flutter_native_splash:
+  color: "#0A1A12"
+  image: assets/images/splash_icon.png
+  android_12:
+    color: "#0A1A12"
+    image: assets/images/splash_icon.png
+    icon_background_color: "#0A1A12"

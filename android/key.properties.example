@@ -1,0 +1,6 @@
+# انسخ الملف ده لـ key.properties واملأ القيم الحقيقية.
+# الملف الحقيقي مستثنى من الجيت ومن أي أرشيف سورس.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=yusr
+storeFile=keystore/yusr-release.jks

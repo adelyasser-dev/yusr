@@ -1,0 +1,51 @@
+{
+  "note": "تسجيلات تذكير الصلاة على النبي والذكر — كلها من صاحب التطبيق. كل سطر: معرّف ثابت، الأدوار اللي بيستخدمها (dhikr للدوران، salawat لتذكير الصلاة على النبي)، الملف، النص اللي بيتعرض على الشاشة، المدة، وحقول المصدر. مفيش اسم رخصة ومفيش مصدر خارجي. كل سطر فيه كمان rawSound: اسم الملف في res/raw اللي بيبقى صوت قناة الإشعار — عشان التسجيل يسمع والتليفون مقفول والشاشة مطفية من غير ما يعتمد على فتح شاشة.",
+  "items": [
+    {
+      "id": "dhikr-istighfar",
+      "roles": [
+        "dhikr"
+      ],
+      "file": "astaghfirullah.mp3",
+      "title": "أستغفر الله وأتوب إليه",
+      "duration": 5,
+      "licence": "",
+      "licenceUrl": "",
+      "credit": "",
+      "attribution": "تسجيلات من صاحب التطبيق",
+      "provenance": "owner",
+      "rawSound": "reminder_astaghfirullah"
+    },
+    {
+      "id": "dhikr-tasbih",
+      "roles": [
+        "dhikr"
+      ],
+      "file": "sobhan_allah_2.mp3",
+      "title": "سبحان الله وبحمده",
+      "duration": 4,
+      "licence": "",
+      "licenceUrl": "",
+      "credit": "",
+      "attribution": "تسجيلات من صاحب التطبيق",
+      "provenance": "owner",
+      "rawSound": "reminder_sobhan_allah_2"
+    },
+    {
+      "id": "salawat-muhammad",
+      "roles": [
+        "dhikr",
+        "salawat"
+      ],
+      "file": "sallu_ala_muhammad.mp3",
+      "title": "اللهم صل على سيدنا محمد",
+      "duration": 5,
+      "licence": "",
+      "licenceUrl": "",
+      "credit": "",
+      "attribution": "تسجيلات من صاحب التطبيق",
+      "provenance": "owner",
+      "rawSound": "reminder_sallu_ala_muhammad"
+    }
+  ]
+}

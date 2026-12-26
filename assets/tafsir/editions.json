@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-12",
+  "editions": [
+    {
+      "id": "moyassar",
+      "name": "التفسير الميسر",
+      "publisher": "مجمع الملك فهد لطباعة المصحف الشريف",
+      "source": "QuranEnc.com",
+      "key": "arabic_moyassar",
+      "version": "1.0.0"
+    },
+    {
+      "id": "mokhtasar",
+      "name": "المختصر في التفسير",
+      "publisher": "مركز تفسير للدراسات القرآنية",
+      "source": "QuranEnc.com",
+      "key": "arabic_mokhtasar",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+/tmp/kp/android/app/.cxx/RelWithDebInfo/6h3p6d6r/arm64-v8a/CMakeFiles/edit_cache.dir
+/tmp/kp/android/app/.cxx/RelWithDebInfo/6h3p6d6r/arm64-v8a/CMakeFiles/rebuild_cache.dir

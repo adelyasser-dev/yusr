@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">يَسِر</string>
+    <string name="widget_description">ويدجت متابعة ختم القرآن اليومي</string>
+    <string name="ayah_widget_name">آية وتشجيع</string>
+
+    <string name="prayer_widget_description">مواقيت الصلاة والوقت الباقي للصلاة الجاية</string>
+    <string name="wird_widget_description">وردك النهاردة وصفحاتك</string>
+    <string name="prayer_tracker_description">صلوات اليوم</string>
+    <string name="lock_widget_name">ملخص على شاشة القفل</string>
+    <string name="lock_widget_description">الهجري والصلاة الجاية وورد النهاردة على خلفية شفافة</string>
+</resources>

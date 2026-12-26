@@ -1,0 +1,1069 @@
+{
+ "ranges": [
+  {
+   "itemId": "hisn/h-002/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14440,
+   "basis": "whole-file-single-item",
+   "chapter": 2
+  },
+  {
+   "itemId": "hisn/h-003/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 20296,
+   "basis": "whole-file-single-item",
+   "chapter": 3
+  },
+  {
+   "itemId": "hisn/h-004/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 8880,
+   "basis": "aligned-pause-verified",
+   "chapter": 4,
+   "rateSpread": 1.22
+  },
+  {
+   "itemId": "hisn/h-004/2",
+   "variant": "both",
+   "startMs": 8880,
+   "endMs": 19744,
+   "basis": "aligned-pause-verified",
+   "chapter": 4,
+   "rateSpread": 1.22
+  },
+  {
+   "itemId": "hisn/h-005/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 8464,
+   "basis": "whole-file-single-item",
+   "chapter": 5
+  },
+  {
+   "itemId": "hisn/h-006/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 12712,
+   "basis": "whole-file-single-item",
+   "chapter": 6
+  },
+  {
+   "itemId": "hisn/h-007/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 6856,
+   "basis": "whole-file-single-item",
+   "chapter": 7
+  },
+  {
+   "itemId": "hisn/h-008/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 8680,
+   "basis": "whole-file-single-item",
+   "chapter": 8
+  },
+  {
+   "itemId": "hisn/h-009/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 17590,
+   "basis": "aligned-pause-verified",
+   "chapter": 9,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-009/2",
+   "variant": "both",
+   "startMs": 17590,
+   "endMs": 26900,
+   "basis": "aligned-pause-verified",
+   "chapter": 9,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-009/3",
+   "variant": "both",
+   "startMs": 26900,
+   "endMs": 42832,
+   "basis": "aligned-pause-verified",
+   "chapter": 9,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-011/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 20152,
+   "basis": "whole-file-single-item",
+   "chapter": 11
+  },
+  {
+   "itemId": "hisn/h-012/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 95128,
+   "basis": "whole-file-single-item",
+   "chapter": 12
+  },
+  {
+   "itemId": "hisn/h-013/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 28984,
+   "basis": "whole-file-single-item",
+   "chapter": 13
+  },
+  {
+   "itemId": "hisn/h-014/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 19912,
+   "basis": "whole-file-single-item",
+   "chapter": 14
+  },
+  {
+   "itemId": "hisn/h-020/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 11460,
+   "basis": "aligned-pause-verified",
+   "chapter": 20,
+   "rateSpread": 1.17
+  },
+  {
+   "itemId": "hisn/h-020/2",
+   "variant": "both",
+   "startMs": 11460,
+   "endMs": 26200,
+   "basis": "aligned-pause-verified",
+   "chapter": 20,
+   "rateSpread": 1.17
+  },
+  {
+   "itemId": "hisn/h-022/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 33352,
+   "basis": "whole-file-single-item",
+   "chapter": 22
+  },
+  {
+   "itemId": "hisn/h-023/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 34640,
+   "basis": "aligned-pause-verified",
+   "chapter": 23,
+   "rateSpread": 1.11
+  },
+  {
+   "itemId": "hisn/h-023/2",
+   "variant": "both",
+   "startMs": 34640,
+   "endMs": 64144,
+   "basis": "aligned-pause-verified",
+   "chapter": 23,
+   "rateSpread": 1.11
+  },
+  {
+   "itemId": "hisn/h-026/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 114280,
+   "basis": "whole-file-single-item",
+   "chapter": 26
+  },
+  {
+   "itemId": "hisn/h-027/2",
+   "variant": "both",
+   "startMs": 76300,
+   "endMs": 167460,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/3",
+   "variant": "am",
+   "startMs": 170480,
+   "endMs": 211280,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/4",
+   "variant": "am",
+   "startMs": 226460,
+   "endMs": 238540,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/5",
+   "variant": "both",
+   "startMs": 251890,
+   "endMs": 278540,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/7",
+   "variant": "am",
+   "startMs": 308020,
+   "endMs": 319440,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/8",
+   "variant": "both",
+   "startMs": 321860,
+   "endMs": 354200,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/9",
+   "variant": "both",
+   "startMs": 356670,
+   "endMs": 366900,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/11",
+   "variant": "both",
+   "startMs": 407760,
+   "endMs": 436020,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/12",
+   "variant": "both",
+   "startMs": 439180,
+   "endMs": 452600,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/13",
+   "variant": "both",
+   "startMs": 456030,
+   "endMs": 469300,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/14",
+   "variant": "both",
+   "startMs": 471450,
+   "endMs": 486180,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/16",
+   "variant": "am",
+   "startMs": 512230,
+   "endMs": 534859,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/18",
+   "variant": "both",
+   "startMs": 546230,
+   "endMs": 563839,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/19",
+   "variant": "am",
+   "startMs": 567570,
+   "endMs": 581400,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-027/20",
+   "variant": "am",
+   "startMs": 584430,
+   "endMs": 599500,
+   "basis": "listened-on-device"
+  },
+  {
+   "itemId": "hisn/h-029/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 19384,
+   "basis": "whole-file-single-item",
+   "chapter": 29
+  },
+  {
+   "itemId": "hisn/h-030/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 22648,
+   "basis": "whole-file-single-item",
+   "chapter": 30
+  },
+  {
+   "itemId": "hisn/h-033/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 22960,
+   "basis": "whole-file-single-item",
+   "chapter": 33
+  },
+  {
+   "itemId": "hisn/h-034/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 50300,
+   "basis": "aligned-pause-verified",
+   "chapter": 34,
+   "rateSpread": 1.21
+  },
+  {
+   "itemId": "hisn/h-034/2",
+   "variant": "both",
+   "startMs": 50300,
+   "endMs": 68560,
+   "basis": "aligned-pause-verified",
+   "chapter": 34,
+   "rateSpread": 1.21
+  },
+  {
+   "itemId": "hisn/h-037/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 29760,
+   "basis": "aligned-pause-verified",
+   "chapter": 37,
+   "rateSpread": 1.13
+  },
+  {
+   "itemId": "hisn/h-037/2",
+   "variant": "both",
+   "startMs": 29760,
+   "endMs": 87136,
+   "basis": "aligned-pause-verified",
+   "chapter": 37,
+   "rateSpread": 1.13
+  },
+  {
+   "itemId": "hisn/h-038/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16720,
+   "basis": "whole-file-single-item",
+   "chapter": 38
+  },
+  {
+   "itemId": "hisn/h-039/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9040,
+   "basis": "whole-file-single-item",
+   "chapter": 39
+  },
+  {
+   "itemId": "hisn/h-040/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 6720,
+   "basis": "aligned-pause-verified",
+   "chapter": 40,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-040/2",
+   "variant": "both",
+   "startMs": 6720,
+   "endMs": 12490,
+   "basis": "aligned-pause-verified",
+   "chapter": 40,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-040/3",
+   "variant": "both",
+   "startMs": 12490,
+   "endMs": 28144,
+   "basis": "aligned-pause-verified",
+   "chapter": 40,
+   "rateSpread": 1.29
+  },
+  {
+   "itemId": "hisn/h-041/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14180,
+   "basis": "aligned-pause-verified",
+   "chapter": 41,
+   "rateSpread": 1.24
+  },
+  {
+   "itemId": "hisn/h-041/2",
+   "variant": "both",
+   "startMs": 14180,
+   "endMs": 33304,
+   "basis": "aligned-pause-verified",
+   "chapter": 41,
+   "rateSpread": 1.24
+  },
+  {
+   "itemId": "hisn/h-042/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14824,
+   "basis": "whole-file-single-item",
+   "chapter": 42
+  },
+  {
+   "itemId": "hisn/h-043/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16912,
+   "basis": "whole-file-single-item",
+   "chapter": 43
+  },
+  {
+   "itemId": "hisn/h-044/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 21280,
+   "basis": "whole-file-single-item",
+   "chapter": 44
+  },
+  {
+   "itemId": "hisn/h-046/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10816,
+   "basis": "whole-file-single-item",
+   "chapter": 46
+  },
+  {
+   "itemId": "hisn/h-047/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 35440,
+   "basis": "whole-file-single-item",
+   "chapter": 47
+  },
+  {
+   "itemId": "hisn/h-048/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 23176,
+   "basis": "whole-file-single-item",
+   "chapter": 48
+  },
+  {
+   "itemId": "hisn/h-050/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 31960,
+   "basis": "whole-file-single-item",
+   "chapter": 50
+  },
+  {
+   "itemId": "hisn/h-052/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 12904,
+   "basis": "whole-file-single-item",
+   "chapter": 52
+  },
+  {
+   "itemId": "hisn/h-053/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 19384,
+   "basis": "whole-file-single-item",
+   "chapter": 53
+  },
+  {
+   "itemId": "hisn/h-054/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 31360,
+   "basis": "whole-file-single-item",
+   "chapter": 54
+  },
+  {
+   "itemId": "hisn/h-057/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 29728,
+   "basis": "whole-file-single-item",
+   "chapter": 57
+  },
+  {
+   "itemId": "hisn/h-058/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10912,
+   "basis": "whole-file-single-item",
+   "chapter": 58
+  },
+  {
+   "itemId": "hisn/h-059/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10432,
+   "basis": "whole-file-single-item",
+   "chapter": 59
+  },
+  {
+   "itemId": "hisn/h-060/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 25456,
+   "basis": "whole-file-single-item",
+   "chapter": 60
+  },
+  {
+   "itemId": "hisn/h-062/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14392,
+   "basis": "whole-file-single-item",
+   "chapter": 62
+  },
+  {
+   "itemId": "hisn/h-063/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 19210,
+   "basis": "aligned-pause-verified",
+   "chapter": 63,
+   "rateSpread": 1.07
+  },
+  {
+   "itemId": "hisn/h-063/2",
+   "variant": "both",
+   "startMs": 19210,
+   "endMs": 29490,
+   "basis": "aligned-pause-verified",
+   "chapter": 63,
+   "rateSpread": 1.07
+  },
+  {
+   "itemId": "hisn/h-063/3",
+   "variant": "both",
+   "startMs": 29490,
+   "endMs": 44824,
+   "basis": "aligned-pause-verified",
+   "chapter": 63,
+   "rateSpread": 1.07
+  },
+  {
+   "itemId": "hisn/h-064/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9592,
+   "basis": "whole-file-single-item",
+   "chapter": 64
+  },
+  {
+   "itemId": "hisn/h-065/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9256,
+   "basis": "whole-file-single-item",
+   "chapter": 65
+  },
+  {
+   "itemId": "hisn/h-066/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16408,
+   "basis": "whole-file-single-item",
+   "chapter": 66
+  },
+  {
+   "itemId": "hisn/h-067/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 23656,
+   "basis": "whole-file-single-item",
+   "chapter": 67
+  },
+  {
+   "itemId": "hisn/h-068/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 11340,
+   "basis": "aligned-pause-verified",
+   "chapter": 68,
+   "rateSpread": 1.14
+  },
+  {
+   "itemId": "hisn/h-068/2",
+   "variant": "both",
+   "startMs": 11340,
+   "endMs": 23632,
+   "basis": "aligned-pause-verified",
+   "chapter": 68,
+   "rateSpread": 1.14
+  },
+  {
+   "itemId": "hisn/h-071/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14152,
+   "basis": "whole-file-single-item",
+   "chapter": 71
+  },
+  {
+   "itemId": "hisn/h-073/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16384,
+   "basis": "whole-file-single-item",
+   "chapter": 73
+  },
+  {
+   "itemId": "hisn/h-074/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 20968,
+   "basis": "whole-file-single-item",
+   "chapter": 74
+  },
+  {
+   "itemId": "hisn/h-075/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10504,
+   "basis": "whole-file-single-item",
+   "chapter": 75
+  },
+  {
+   "itemId": "hisn/h-076/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 22000,
+   "basis": "whole-file-single-item",
+   "chapter": 76
+  },
+  {
+   "itemId": "hisn/h-077/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 22984,
+   "basis": "whole-file-single-item",
+   "chapter": 77
+  },
+  {
+   "itemId": "hisn/h-078/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10984,
+   "basis": "whole-file-single-item",
+   "chapter": 78
+  },
+  {
+   "itemId": "hisn/h-079/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14080,
+   "basis": "whole-file-single-item",
+   "chapter": 79
+  },
+  {
+   "itemId": "hisn/h-080/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 30184,
+   "basis": "whole-file-single-item",
+   "chapter": 80
+  },
+  {
+   "itemId": "hisn/h-081/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 13792,
+   "basis": "whole-file-single-item",
+   "chapter": 81
+  },
+  {
+   "itemId": "hisn/h-082/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9232,
+   "basis": "whole-file-single-item",
+   "chapter": 82
+  },
+  {
+   "itemId": "hisn/h-083/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 15544,
+   "basis": "whole-file-single-item",
+   "chapter": 83
+  },
+  {
+   "itemId": "hisn/h-084/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 21232,
+   "basis": "whole-file-single-item",
+   "chapter": 84
+  },
+  {
+   "itemId": "hisn/h-085/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 15040,
+   "basis": "whole-file-single-item",
+   "chapter": 85
+  },
+  {
+   "itemId": "hisn/h-086/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 7360,
+   "basis": "whole-file-single-item",
+   "chapter": 86
+  },
+  {
+   "itemId": "hisn/h-087/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9208,
+   "basis": "whole-file-single-item",
+   "chapter": 87
+  },
+  {
+   "itemId": "hisn/h-088/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16672,
+   "basis": "whole-file-single-item",
+   "chapter": 88
+  },
+  {
+   "itemId": "hisn/h-089/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10096,
+   "basis": "whole-file-single-item",
+   "chapter": 89
+  },
+  {
+   "itemId": "hisn/h-090/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9328,
+   "basis": "whole-file-single-item",
+   "chapter": 90
+  },
+  {
+   "itemId": "hisn/h-091/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14344,
+   "basis": "whole-file-single-item",
+   "chapter": 91
+  },
+  {
+   "itemId": "hisn/h-092/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14704,
+   "basis": "whole-file-single-item",
+   "chapter": 92
+  },
+  {
+   "itemId": "hisn/h-093/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 7912,
+   "basis": "whole-file-single-item",
+   "chapter": 93
+  },
+  {
+   "itemId": "hisn/h-094/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 15088,
+   "basis": "whole-file-single-item",
+   "chapter": 94
+  },
+  {
+   "itemId": "hisn/h-095/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 45496,
+   "basis": "whole-file-single-item",
+   "chapter": 95
+  },
+  {
+   "itemId": "hisn/h-096/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 71128,
+   "basis": "whole-file-single-item",
+   "chapter": 96
+  },
+  {
+   "itemId": "hisn/h-097/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 38632,
+   "basis": "whole-file-single-item",
+   "chapter": 97
+  },
+  {
+   "itemId": "hisn/h-098/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 24856,
+   "basis": "whole-file-single-item",
+   "chapter": 98
+  },
+  {
+   "itemId": "hisn/h-099/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 7744,
+   "basis": "whole-file-single-item",
+   "chapter": 99
+  },
+  {
+   "itemId": "hisn/h-100/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10912,
+   "basis": "whole-file-single-item",
+   "chapter": 100
+  },
+  {
+   "itemId": "hisn/h-101/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 9190,
+   "basis": "aligned-pause-verified",
+   "chapter": 101,
+   "rateSpread": 1.17
+  },
+  {
+   "itemId": "hisn/h-101/2",
+   "variant": "both",
+   "startMs": 9190,
+   "endMs": 23608,
+   "basis": "aligned-pause-verified",
+   "chapter": 101,
+   "rateSpread": 1.17
+  },
+  {
+   "itemId": "hisn/h-102/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14608,
+   "basis": "whole-file-single-item",
+   "chapter": 102
+  },
+  {
+   "itemId": "hisn/h-103/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 20416,
+   "basis": "whole-file-single-item",
+   "chapter": 103
+  },
+  {
+   "itemId": "hisn/h-104/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 13096,
+   "basis": "whole-file-single-item",
+   "chapter": 104
+  },
+  {
+   "itemId": "hisn/h-105/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 37432,
+   "basis": "whole-file-single-item",
+   "chapter": 105
+  },
+  {
+   "itemId": "hisn/h-106/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 27304,
+   "basis": "whole-file-single-item",
+   "chapter": 106
+  },
+  {
+   "itemId": "hisn/h-109/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 10888,
+   "basis": "whole-file-single-item",
+   "chapter": 109
+  },
+  {
+   "itemId": "hisn/h-110/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 24304,
+   "basis": "whole-file-single-item",
+   "chapter": 110
+  },
+  {
+   "itemId": "hisn/h-111/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 18496,
+   "basis": "whole-file-single-item",
+   "chapter": 111
+  },
+  {
+   "itemId": "hisn/h-112/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 17560,
+   "basis": "whole-file-single-item",
+   "chapter": 112
+  },
+  {
+   "itemId": "hisn/h-113/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 31120,
+   "basis": "whole-file-single-item",
+   "chapter": 113
+  },
+  {
+   "itemId": "hisn/h-114/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 19240,
+   "basis": "whole-file-single-item",
+   "chapter": 114
+  },
+  {
+   "itemId": "hisn/h-115/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 22624,
+   "basis": "whole-file-single-item",
+   "chapter": 115
+  },
+  {
+   "itemId": "hisn/h-116/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 14392,
+   "basis": "whole-file-single-item",
+   "chapter": 116
+  },
+  {
+   "itemId": "hisn/h-117/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 17056,
+   "basis": "whole-file-single-item",
+   "chapter": 117
+  },
+  {
+   "itemId": "hisn/h-118/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 67576,
+   "basis": "whole-file-single-item",
+   "chapter": 118
+  },
+  {
+   "itemId": "hisn/h-119/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 23272,
+   "basis": "whole-file-single-item",
+   "chapter": 119
+  },
+  {
+   "itemId": "hisn/h-120/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 25360,
+   "basis": "whole-file-single-item",
+   "chapter": 120
+  },
+  {
+   "itemId": "hisn/h-121/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 31120,
+   "basis": "whole-file-single-item",
+   "chapter": 121
+  },
+  {
+   "itemId": "hisn/h-123/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 16792,
+   "basis": "whole-file-single-item",
+   "chapter": 123
+  },
+  {
+   "itemId": "hisn/h-124/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 20800,
+   "basis": "whole-file-single-item",
+   "chapter": 124
+  },
+  {
+   "itemId": "hisn/h-125/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 18016,
+   "basis": "whole-file-single-item",
+   "chapter": 125
+  },
+  {
+   "itemId": "hisn/h-126/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 8248,
+   "basis": "whole-file-single-item",
+   "chapter": 126
+  },
+  {
+   "itemId": "hisn/h-127/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 13792,
+   "basis": "whole-file-single-item",
+   "chapter": 127
+  },
+  {
+   "itemId": "hisn/h-128/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 43840,
+   "basis": "whole-file-single-item",
+   "chapter": 128
+  },
+  {
+   "itemId": "hisn/h-131/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 17008,
+   "basis": "whole-file-single-item",
+   "chapter": 131
+  },
+  {
+   "itemId": "hisn/h-132/1",
+   "variant": "both",
+   "startMs": 0,
+   "endMs": 111472,
+   "basis": "whole-file-single-item",
+   "chapter": 132
+  }
+ ],
+ "note": "المدى المفعّل ده بس اللي اتسمع واتأكد منه على الجهاز: ستة في مراجعة ١٢ ديسمبر، وتسعة في مراجعة ١٣ ديسمبر (الباب ٢٧)، بأرقام المراجعة النهائية. الأذكار اللي بصيغة am بتظهر في تبويب الصباح بس. التشغيل من ملف الباب الأصلي زي ما هو، بدون قص ولا تصدير. | المدى الكامل (basis=whole-file-single-item) للأبواب اللي فيها ذكر واحد بس: الملف كله هو الذكر، من غير أي قص ومن غير أي سماع لحدود، لأن مفيش حدود.",
+ "chapterVariants": {
+  "27": "mixed"
+ },
+ "chapterVariantsNote": "باب ٢٧ (الصباح والمساء): التسجيل بيقرأ نسخة الصباح ونسخة المساء في نفس الملف، فمينفعش يتقدّم كتشغيل كامل لتبويب واحد. الدليل من التفريغ: ٢١٢.١٥ «وإذا أمس قال رب أسألك خير ما في هذه الليلة»، ٢٢٠.١٥ «وأعوذ بك من شر ما في هذه الليلة»، ٢٣١.١٥ و٢٤٢.١٥ «بك أمسينا / اللهم بك أمسينا»، ومقدمة الباب عند ٠.٠٠ وفيها «أصبحنا» (الذكر ٣ ١٧٠.٤٨-٢١١.٢٨). فالتشغيل الكامل مقفول للباب ده، والذكر الواحد بيتشغّل من الكارت بمداه المتحقق منه.",
+ "wholeFileNote": "whole-file-single-item: the chapter recording holds exactly one dhikr in the app data, so the clip is the whole untouched file. No boundary judgement and no listening involved.",
+ "alignedNote": "aligned-pause-verified: boundary between two adhkar found by forced alignment of the chapter text, snapped to a detected pause, and accepted only when the four gates agree (segment count = item count, every segment over 3 s, words-per-second spread at most 1.4, every boundary on a pause). No listening."
+}

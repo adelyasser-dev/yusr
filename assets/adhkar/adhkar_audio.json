@@ -1,0 +1,1190 @@
+{
+ "schema": "ADHKAR-AUDIO",
+ "schemaVersion": 1,
+ "reciter": "حمد الدريهم",
+ "publisher": "IslamHouse.com",
+ "itemUrl": "https://islamhouse.com/ar/audios/263352/",
+ "licence": "استخدام مسموح من IslamHouse.com لتحميل اختياري داخل التطبيق، بدون تعديل وبدون مزج، مع نسبة التسجيل للشيخ حمد الدريهم وذكر IslamHouse.com ورابط المادة. ممنوع البيع أو الاشتراك أو ادّعاء أن التطبيق أنتج التسجيل.",
+ "totalBytes": 57649239,
+ "chapters": [
+  {
+   "chapterId": "h-001",
+   "num": 1,
+   "title": "أَذْكَارُ الاسْتِيقَاظِ مِنَ النَّومِ",
+   "sourceTitle": "أذكار الاستيقاظ من النوم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_002_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 3145052,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-002",
+   "num": 2,
+   "title": "دُعَاءُ لُبْسِ الثَّوْبِ",
+   "sourceTitle": "دعاء ُلبْس الثوب",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_003_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 163852,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-003",
+   "num": 3,
+   "title": "دُعَاءُ لُبْسِ الثَّوْبِ الجَدِيدِ",
+   "sourceTitle": "دعاء ُلبْس الثوب الجديد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_004_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 210714,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-004",
+   "num": 4,
+   "title": "الدُّعَاءُ لِمَنْ لَبِسَ ثَوْباً جَدِيداً",
+   "sourceTitle": "الدعاء لمن لبس ثوبا جديدا",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_005_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 206302,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-005",
+   "num": 5,
+   "title": "مَا يَقُولُ إِذَا وَضَعَ ثَوْبَهُ",
+   "sourceTitle": "ما يقول إذا وضع ثوبه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_006_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 116052,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-006",
+   "num": 6,
+   "title": "دُعَاءُ دُخُولِ الْخَلاءِ",
+   "sourceTitle": "دعاء دخول الخلاء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_007_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 150028,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-007",
+   "num": 7,
+   "title": "دُعَاءُ الْخُرُوجِ مِنَ الْخَلاَءِ",
+   "sourceTitle": "دعاء الخروج من الخلاء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_008_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 103190,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-008",
+   "num": 8,
+   "title": "الذِّكْرُ قَبْلَ الْوُضُوءِ",
+   "sourceTitle": "الذكر قبل الوضوء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_009_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 117772,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-009",
+   "num": 9,
+   "title": "الذِّكْرُ بَعْدَ الْفَرَاغِ مِنَ الْوُضُوءِ",
+   "sourceTitle": "الذكر بعد الفراغ من الوضوء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_010_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 391010,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-010",
+   "num": 10,
+   "title": "الذِّكْرُ عِنْدَ الْخُرُوجِ مِنَ الْمَنْزِلِ",
+   "sourceTitle": "الذكر عند الخروج من المنزل",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_011_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 328802,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-011",
+   "num": 11,
+   "title": "الذِّكْرُ عِنْدَ دُخُولِ المَنْزِلِ",
+   "sourceTitle": "الذكر عند دخول المنزل",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_012_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 209560,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-012",
+   "num": 12,
+   "title": "دُعَاءُ الذَّهَابِ إِلَى الْمَسْجِدِ",
+   "sourceTitle": "دعاء الذهاب إلى المسجد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_013_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 809370,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-013",
+   "num": 13,
+   "title": "دُعَاءُ دُخُولِ المَسْجِدِ",
+   "sourceTitle": "دعاء دخول المسجد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_014_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 280206,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-014",
+   "num": 14,
+   "title": "دُعَاءُ الْخُرُوجِ مِنَ الْمَسْجِدِ",
+   "sourceTitle": "دعاء الخروج من المسجد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_015_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 207640,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-015",
+   "num": 15,
+   "title": "أَذكَارُ الأَذَانِ",
+   "sourceTitle": "أذكار الآذان",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_016_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 710470,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-016",
+   "num": 16,
+   "title": "دُعَاءُ الاسْتِفْتَاحِ",
+   "sourceTitle": "دعاء الاستفتاح",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_017_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 2387786,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-017",
+   "num": 17,
+   "title": "دُعَاءُ الرُّكُوعِ",
+   "sourceTitle": "دعاء الركوع",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_018_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 489284,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-018",
+   "num": 18,
+   "title": "دُعَاءُ الرَّفْعِ مِنَ الرُّكُوعِ",
+   "sourceTitle": "دعاء الرفع من الركوع",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_019_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 474326,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-019",
+   "num": 19,
+   "title": "دُعَاءُ السُّجُودِ",
+   "sourceTitle": "دعاء السجود",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_020_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 817604,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-020",
+   "num": 20,
+   "title": "دُعَاءُ الْجلْسَةِ بَيْنَ السَّجْدَتَيْنِ",
+   "sourceTitle": "دعاء الجلسة بين السجدتين",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_021_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 257950,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-021",
+   "num": 21,
+   "title": "دُعَاءُ سُجُودِ التِّلاَوَةِ",
+   "sourceTitle": "دعاء سجود التلاوة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_022_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 354896,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-022",
+   "num": 22,
+   "title": "التَّشَهُّدُ",
+   "sourceTitle": "التشهد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_023_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 315130,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-023",
+   "num": 23,
+   "title": "الصَّلاةُ عَلَى النَّبيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بَعْدَ التَّشَهُّدِ",
+   "sourceTitle": "الصلاة على النبي بعد التشهد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_024_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 561508,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-024",
+   "num": 24,
+   "title": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
+   "sourceTitle": "الدعاء بعد التشهد الأخير قبل السلام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_025_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 2294132,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-025",
+   "num": 25,
+   "title": "الأَذْكَارُ بَعْدَ السَّلاَمِ مِنَ الصَّلاَةِ",
+   "sourceTitle": "الأذكار بعد السلام من الصلاة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_026_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 2465574,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-026",
+   "num": 26,
+   "title": "دُعَاءُ صَلاَةِ الاسْتِخَارَةِ",
+   "sourceTitle": "دعاء صلاة الاستخارة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_027_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 962580,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-027",
+   "num": 27,
+   "title": "أَذْكَارُ الصَّبَاحِ وَالْمَسَاءِ",
+   "sourceTitle": "أذكار الصباح والمساء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_028_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 5235926,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-028",
+   "num": 28,
+   "title": "أَذْكَارُ النَّوْمِ",
+   "sourceTitle": "أذكار النوم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_029_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 3934724,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-029",
+   "num": 29,
+   "title": "الدُّعَاءُ إِذَا تَقَلَّبَ لَيْلاً",
+   "sourceTitle": "الدعاء إذا تقلب ليلا",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_030_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 203414,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-030",
+   "num": 30,
+   "title": "دُعَاءُ الْفَزَعِ فِي النَّوْمِ وَمَنْ بُلِيَ بِالْوِحْشَةِ",
+   "sourceTitle": "دعاء الفزع في النوم و من بُلِيَ بالوحشة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_031_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 229564,
+   "match": 0.986
+  },
+  {
+   "chapterId": "h-031",
+   "num": 31,
+   "title": "مَا يَفْعَلُ مَنْ رَأَى الرُّؤْيَا أَوِ الْحُلْمَ",
+   "sourceTitle": "ما يفعل من رأى الرؤيا أو الحلم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_032_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 269482,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-032",
+   "num": 32,
+   "title": "دُعَاءُ قُنُوتِ الْوِتْرِ",
+   "sourceTitle": "دعاء قنوت الوتر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_033_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 888268,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-033",
+   "num": 33,
+   "title": "الذِّكْرُ عَقِبَ السَّلاَمِ مِنَ الْوِتْرِ",
+   "sourceTitle": "الذكر عقب السلام من الوتر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_034_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 232032,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-034",
+   "num": 34,
+   "title": "دُعَاءُ الْهَمِّ وَالْحُزْنِ",
+   "sourceTitle": "دعاء الهم والحزن",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_035_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 596814,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-035",
+   "num": 35,
+   "title": "دُعَاءُ الْكَرْبِ",
+   "sourceTitle": "دعاء الكرب",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_036_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 545154,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-036",
+   "num": 36,
+   "title": "دُعَاءُ لِقَاءِ الْعَدُوِّ وَذِي السُّلْطَانِ",
+   "sourceTitle": "دعاء لقاء العدو و ذي السلطان",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_037_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 353190,
+   "match": 0.982
+  },
+  {
+   "chapterId": "h-037",
+   "num": 37,
+   "title": "دُعَاءُ مَنْ خَافَ ظُلْمَ السُّلْطَانِ",
+   "sourceTitle": "دعاء من خاف ظلم السلطان",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_038_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 745436,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-038",
+   "num": 38,
+   "title": "الدُّعَاءُ عَلَى الْعَدُوِّ",
+   "sourceTitle": "الدعاء على العدو",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_039_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 182094,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-039",
+   "num": 39,
+   "title": "مَا يَقُولُ مَنْ خَافَ قَوْماً",
+   "sourceTitle": "ما يقول من خاف قوما",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_040_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 120660,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-040",
+   "num": 40,
+   "title": "دُعَاءُ مَنْ أَصَابَهُ وَسْوَسَةٌ فِي الإِيمَانِ",
+   "sourceTitle": "دعاء من أصابه شك في الإيمان",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_041_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 273508,
+   "match": 0.877
+  },
+  {
+   "chapterId": "h-041",
+   "num": 41,
+   "title": "دُعَاءُ قَضَاءِ الدَّيْنِ",
+   "sourceTitle": "دعاء قضاء الدين",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_042_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 314764,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-042",
+   "num": 42,
+   "title": "دُعَاءُ الوَسْوَسَةِ فِي الصَّلاَةِ وَالْقِرَاءَةِ",
+   "sourceTitle": "دعاء الوسوسة في الصلاة و القراءة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_043_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 166958,
+   "match": 0.984
+  },
+  {
+   "chapterId": "h-043",
+   "num": 43,
+   "title": "دُعَاءُ مَنِ اسْتَصْعَبَ عَلَيْهِ أَمْرٌ",
+   "sourceTitle": "دعاء من استصعب عليه أمر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_044_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 183644,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-044",
+   "num": 44,
+   "title": "مَا يَقُولُ وَيَفْعَلُ مَنْ أَذْنَبَ ذَنْباً",
+   "sourceTitle": "ما يقول ويفعل من أذنب ذنبا",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_045_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 218594,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-045",
+   "num": 45,
+   "title": "دُعَاءُ طَرْدِ الشَّيطَانِ وَوَسَاوِسِهِ",
+   "sourceTitle": "دعاء طرد الشيطان و وساوسه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_046_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 157920,
+   "match": 0.98
+  },
+  {
+   "chapterId": "h-046",
+   "num": 46,
+   "title": "الدُّعَاءُ حِينَمَا يَقَعُ مَا لاَ يَرْضَاهُ أَوْ غُلِبَ عَلَى أَمْرِهِ",
+   "sourceTitle": "الدعاء حينما يقع ما لا يرضاه أو ُ غلب على أمره",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_047_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 134922,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-047",
+   "num": 47,
+   "title": "تَهْنِئَةُ المَوْلُودِ لَهُ وَجَوَابُهُ",
+   "sourceTitle": "تهنئة المولود له وجوابه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_048_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 331868,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-048",
+   "num": 48,
+   "title": "مَا يُعوَّذُ بِهِ الأَوْلاَدُ",
+   "sourceTitle": "ما يعوذ به الأولاد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_049_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 233746,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-049",
+   "num": 49,
+   "title": "الدُّعَاءُ لِلْمَرِيضِ فِي عِيَادَتِهِ",
+   "sourceTitle": "الدعاء للمريض في عيادته",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_050_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 211100,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-050",
+   "num": 50,
+   "title": "فَضْلُ عِيَادَةِ المَرِيضِ",
+   "sourceTitle": "فضل عيادة المريض",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_051_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 304014,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-051",
+   "num": 51,
+   "title": "دُعَاءُ المَرِيضِ الَّذِي يَئِسَ مِنْ حَيَاتِهِ",
+   "sourceTitle": "دعاء المريض الذي يئس من حياته",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_052_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 571496,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-052",
+   "num": 52,
+   "title": "تَلْقِينُ المُحْتَضَرِ",
+   "sourceTitle": "تلقين المحتضر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_053_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 151560,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-053",
+   "num": 53,
+   "title": "دُعَاءُ مَن أُصِيبَ بِمُصِيبَةٍ",
+   "sourceTitle": "دعاء من أصيب بمصيبة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_054_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 203412,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-054",
+   "num": 54,
+   "title": "الدُّعَاءُ عِنْدَ إِغْمَاضِ المَيِّتِ",
+   "sourceTitle": "الدعاء عند إغماض الميت",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_055_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 299226,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-055",
+   "num": 55,
+   "title": "الدُّعَاءُ لِلمَيِّتِ فِي الصَّلاَةِ عَلَيْهِ",
+   "sourceTitle": "الدعاء للميت في الصلاة عليه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_056_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 1115236,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-056",
+   "num": 56,
+   "title": "الدُّعَاءُ لِلْفَرَطِ فِي الصَّلاَةِ عَلَيْهِ",
+   "sourceTitle": "الدعاء للفرط في الصلاة عليه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_057_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 559780,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-057",
+   "num": 57,
+   "title": "دُعَاءُ التَّعْزِيَةِ",
+   "sourceTitle": "دعاء التعزية",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_058_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 286150,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-058",
+   "num": 58,
+   "title": "الدُّعَاءُ عِنْدَ إِدْخَالِ الميِّتِ الْقَبْرَ",
+   "sourceTitle": "الدعاء عند إدخال الميت القبر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_059_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 135654,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-059",
+   "num": 59,
+   "title": "الدُّعَاءُ بَعْدَ دَفْنِ المَيِّتِ",
+   "sourceTitle": "الدعاء بعد دفن الميت",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_060_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 131798,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-060",
+   "num": 60,
+   "title": "دُعَاءُ زِيَارَةِ الْقُبُورِ",
+   "sourceTitle": "دعاء زيارة القبور",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_061_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 251984,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-061",
+   "num": 61,
+   "title": "دُعَاءُ الرِّيحِ",
+   "sourceTitle": "دعاء الريح",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_062_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 304962,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-062",
+   "num": 62,
+   "title": "دُعَاءُ الرَّعْدِ",
+   "sourceTitle": "دعاء الرعد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_063_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 163458,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-063",
+   "num": 63,
+   "title": "مِنْ أَدْعِيَةِ الاسْتِسْقَاءِ",
+   "sourceTitle": "من أدعية الاستسقاء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_064_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 406930,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-064",
+   "num": 64,
+   "title": "الدُّعَاءُ إِذَا رَأَى الْمَطَرَ",
+   "sourceTitle": "الدعاء إذا نزل المطر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_065_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 125078,
+   "match": 0.85
+  },
+  {
+   "chapterId": "h-065",
+   "num": 65,
+   "title": "الذِّكْرُ بَعْدَ نُزُولِ الْمَطَرِ",
+   "sourceTitle": "الذكر بعد نزول المطر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_066_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 122390,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-066",
+   "num": 66,
+   "title": "مِنْ أَدْعِيَةِ الاسْتِصْحَاءِ",
+   "sourceTitle": "من أدعية الاستصحاء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_067_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 179602,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-067",
+   "num": 67,
+   "title": "دُعَاءُ رُؤيَةِ الهِلاَلِ",
+   "sourceTitle": "دعاء رؤية الهلال",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_068_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 237582,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-068",
+   "num": 68,
+   "title": "الدُّعَاءُ عِنْدَ إِفْطَارِ الصَّائِمِ",
+   "sourceTitle": "الدعاء عند إفطار الصائم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_069_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 237404,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-069",
+   "num": 69,
+   "title": "الدُّعَاءُ قَبْلَ الطَّعَامِ",
+   "sourceTitle": "الدعاء قبل الطعام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_070_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 339920,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-070",
+   "num": 70,
+   "title": "الدُّعَاءُ عِنْدَ الْفَرَاغِ مِنَ الطَّعَامِ",
+   "sourceTitle": "الدعاء عند الفراغ من الطعام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_071_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 302500,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-071",
+   "num": 71,
+   "title": "دُعَاءُ الضَّيْفِ لِصَاحِبِ الطَّعَامِ",
+   "sourceTitle": "دعاء الضيف لصاحب الطعام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_072_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 161564,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-073",
+   "num": 73,
+   "title": "الدُّعَاءُ إِذَا أَفْطَرَ عِنْدَ أَهْلِ بَيْتٍ",
+   "sourceTitle": "الدعاء إذا أفطر عند أهل بيت",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_074_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 179428,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-074",
+   "num": 74,
+   "title": "دُعَاءُ الصَّائِمِ إِذَا حَضَرَ الطَّعَامُ وَلَمْ يُفْطِرْ",
+   "sourceTitle": "دعاء الصائم إذا حضر الطعام ولم يفطر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_075_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 216116,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-075",
+   "num": 75,
+   "title": "مَا يَقُولُ الصَّائِمُ إِذَا سَابَّهُ أَحَدٌ",
+   "sourceTitle": "ما يقول الصائم إذا سابه أحد",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_076_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 132388,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-076",
+   "num": 76,
+   "title": "الدُّعَاءُ عِنْدَ رُؤْيَةِ بَاكُورَةِ الثَّمَرِ",
+   "sourceTitle": "الدعاء عند رؤية باكورة الثمر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_077_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 224358,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-077",
+   "num": 77,
+   "title": "دُعَاءُ الْعُطَاسِ",
+   "sourceTitle": "دعاء العطاس",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_078_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 232196,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-078",
+   "num": 78,
+   "title": "مَا يُقَالُ لِلْكَافِرِ إِذَا عَطَسَ فَحَمِدَ اللهَ",
+   "sourceTitle": "ما يقال للكافر إذا عطس فحمد الله",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_079_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 136238,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-079",
+   "num": 79,
+   "title": "الدُّعَاءُ لِلْمُتَزَوِّجِ",
+   "sourceTitle": "الدعاء للمتزوج",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_080_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 160970,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-080",
+   "num": 80,
+   "title": "دُعَاءُ المُتَزَوِّجِ وَشِرَاءِ الدَّابَّةِ",
+   "sourceTitle": "دعاء المتزوج و شراء الدابة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_081_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 289826,
+   "match": 0.98
+  },
+  {
+   "chapterId": "h-081",
+   "num": 81,
+   "title": "الدُّعَاءُ قَبْلَ إِتْيَانِ الزَّوْجَةِ",
+   "sourceTitle": "الدعاء قبل إتيان الزوجة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_082_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 158684,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-082",
+   "num": 82,
+   "title": "دُعَاءُ الغَضَبِ",
+   "sourceTitle": "دعاء الغضب",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_083_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 122178,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-083",
+   "num": 83,
+   "title": "دُعَاءُ مَنْ رَأَى مُبْتَلَىً",
+   "sourceTitle": "دعاء من رأى مبتلى",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_084_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 172688,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-084",
+   "num": 84,
+   "title": "مَا يُقَالُ فِي المَجْلِسِ",
+   "sourceTitle": "ما يقال في المجلس",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_085_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 218192,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-085",
+   "num": 85,
+   "title": "كَفَّارَةُ المَجْلِسِ",
+   "sourceTitle": "كفارة المجلس",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_086_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 168646,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-086",
+   "num": 86,
+   "title": "الدُّعَاءُ لِمَنْ قَالَ غَفَرَ اللهُ لَكَ",
+   "sourceTitle": "الدعاء لمن قال غفر الله لك",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_087_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 107234,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-087",
+   "num": 87,
+   "title": "الدُّعَاءُ لِمَنْ صَنَعَ إِلَيْكَ مَعْرُوفاً",
+   "sourceTitle": "الدعاء لمن صنع إليك معروفا",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_088_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 122018,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-088",
+   "num": 88,
+   "title": "مَا يَعْصِمُ اللَّهُ بِهِ مِنَ الدَّجَّالِ",
+   "sourceTitle": "ما يعصم الله به من الدجال",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_089_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 181728,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-089",
+   "num": 89,
+   "title": "الدُّعَاءُ لِمَنْ قَالَ إِنِّي أُحِبُّكَ فِي اللَّهِ",
+   "sourceTitle": "الدعاء لمن قال إني أحبك في الله",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_090_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 129132,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-090",
+   "num": 90,
+   "title": "الدُّعَاءُ لِمَنْ عَرَضَ عَلَيْكَ مَالَهُ",
+   "sourceTitle": "الدعاء لمن عرض عليك ماله",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_091_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 122974,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-091",
+   "num": 91,
+   "title": "الدُّعَاءُ لِمَنْ أَقْرَضَ عِنْدَ القَضَاءِ",
+   "sourceTitle": "الدعاء لمن أقرض عند القضاء",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_092_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 163106,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-092",
+   "num": 92,
+   "title": "دُعَاءُ الْخَوْفِ مِنَ الشِّرْكِ",
+   "sourceTitle": "دعاء الخوف من الشرك",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_093_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 165972,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-093",
+   "num": 93,
+   "title": "الدُّعَاءُ لِمَنْ قَالَ بَارَكَ اللَّهُ فِيكَ",
+   "sourceTitle": "الدعاء لمن قال بارك الله فيك",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_094_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 111654,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-094",
+   "num": 94,
+   "title": "دُعَاءُ كَرَاهِيَةِ الطِّيَرَةِ",
+   "sourceTitle": "دعاء كراهية الطيرة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_095_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 169042,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-095",
+   "num": 95,
+   "title": "دُعَاءُ الرُّكُوبِ",
+   "sourceTitle": "دعاء الركوب",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_096_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 412292,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-096",
+   "num": 96,
+   "title": "دُعَاءُ السَّفَرِ",
+   "sourceTitle": "دعاء السفر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_097_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 617346,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-097",
+   "num": 97,
+   "title": "دُعاءُ دُخُولِ القريَةِ أَوِ البَلْدَةِ",
+   "sourceTitle": "دعاء دخول القرية أو البلدة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_098_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 357410,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-098",
+   "num": 98,
+   "title": "دُعاءُ دُخُولِ السُّوقِ",
+   "sourceTitle": "دعاء دخول السوق",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_099_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 247180,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-099",
+   "num": 99,
+   "title": "الدُّعَاءُ إِذَا تَعِسَ المَرْكُوبُ",
+   "sourceTitle": "الدعاء إذا تعس المركوب",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_100_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 110300,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-100",
+   "num": 100,
+   "title": "دُعَاءُ المُسَافِرِ لِلْمُقيمِ",
+   "sourceTitle": "دعاء المسافر للمقيم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_101_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 135638,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-101",
+   "num": 101,
+   "title": "دُعَاءُ المُقِيمِ لِلْمُسَافِرِ",
+   "sourceTitle": "دعاء المقيم للمسافر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_102_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 237206,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-102",
+   "num": 102,
+   "title": "التَّكبيرُ والتَّسبِيحُ في سَيْرِ السَّفَرِ",
+   "sourceTitle": "التكبير و التسبيح في سير السفر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_103_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 165228,
+   "match": 0.983
+  },
+  {
+   "chapterId": "h-103",
+   "num": 103,
+   "title": "دُعاءُ المُسَافِرِ إِذَا أَسْحَرَ",
+   "sourceTitle": "دعاء المسافر إذا أسحر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_104_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 211674,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-104",
+   "num": 104,
+   "title": "الدُّعَاءُ إِذَا نَزَلَ مَنْزِلاً فِي سَفَرٍ أَوْ غَيْرِهِ",
+   "sourceTitle": "الدعاء إذا نزل مترلا في سفر أو غيره",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_105_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 153142,
+   "match": 0.943
+  },
+  {
+   "chapterId": "h-105",
+   "num": 105,
+   "title": "ذِكْرُ الرُّجُوعِ مِنَ السَّفَرِ",
+   "sourceTitle": "ذكر الرجوع من السفر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_106_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 347798,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-106",
+   "num": 106,
+   "title": "مَا يَقُولُ مَنْ أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يَكْرَهُهُ",
+   "sourceTitle": "ما يقول من أتاه أمر يسره أو يكرهه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_107_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 266802,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-107",
+   "num": 107,
+   "title": "فَضْلُ الصَّلاَةِ عَلَى النَّبيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -",
+   "sourceTitle": "فضل الصلاة على النبي صلى الله عليه وسلم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_108_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 574208,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-108",
+   "num": 108,
+   "title": "إِفْشَاءُ السَّلاَمِ",
+   "sourceTitle": "إفشاء السلام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_109_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 637753,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-109",
+   "num": 109,
+   "title": "كَيْفَ يَرُدُّ السَّلاَمَ عَلَى الْكَافِرِ إِذَا سَلَّمَ",
+   "sourceTitle": "كيف يرد السلام على الكافر إذا سلم؟",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_110_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 135474,
+   "match": 0.985
+  },
+  {
+   "chapterId": "h-110",
+   "num": 110,
+   "title": "الدُّعاءُ عِنْدَ سَمَاعِ صِياحِ الدِّيكِ ونَهِيقِ الْحِمَارِ",
+   "sourceTitle": "دعاء صياح الديك ونهيق الحمار",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_111_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 242792,
+   "match": 0.836
+  },
+  {
+   "chapterId": "h-111",
+   "num": 111,
+   "title": "الدُّعَاءُ عِنْدَ سَمَاعِ نُبَاحِ الْكِلاَبِ بِاللَّيْلِ",
+   "sourceTitle": "دعاء نباح الكلاب بالليل",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_112_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 196318,
+   "match": 0.807
+  },
+  {
+   "chapterId": "h-112",
+   "num": 112,
+   "title": "الدُّعَاءُ لِمَنْ سَبَبْتَهُ",
+   "sourceTitle": "الدعاء لمن سببته",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_113_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 188816,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-113",
+   "num": 113,
+   "title": "مَا يَقُولُ المُسْلِمُ إِذَا مَدَحَ المُسْلِمَ",
+   "sourceTitle": "ما يقول المسلم إذا مدح المسلم",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_114_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 297322,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-114",
+   "num": 114,
+   "title": "مَا يَقُولُ المُسْلِمُ إِذَا زُكِّيَ",
+   "sourceTitle": "ما يقول المسلم إذا زكي",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_115_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 202268,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-115",
+   "num": 115,
+   "title": "كَيْفَ يُلَبِّي المُحْرِمُ فِي الْحَجِّ أَوِ الْعُمْرَةِ",
+   "sourceTitle": "كيف يلبي المحرم في الحج أو العمرة؟",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_116_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 229366,
+   "match": 0.985
+  },
+  {
+   "chapterId": "h-116",
+   "num": 116,
+   "title": "التَّكْبِيرُ إِذَا أَتَى الْحَجَرَ الأَسْوَدَ",
+   "sourceTitle": "التكبير إذا أتى الركن الأسود",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_117_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 163496,
+   "match": 0.929
+  },
+  {
+   "chapterId": "h-117",
+   "num": 117,
+   "title": "الدُّعَاءُ بَيْنَ الرُّكْنِ الْيَمَانِيِّ وَالْحَجَرِ الأَسْوَدِ",
+   "sourceTitle": "الدعاء بين الركن اليماني والحجر الأسود",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_118_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 184828,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-118",
+   "num": 118,
+   "title": "دُعَاءُ الْوُقُوفِ عَلَى الصَّفَا وَالمَرْوَةِ",
+   "sourceTitle": "دعاء الوقوف على الصفا والمروة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_119_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 588970,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-119",
+   "num": 119,
+   "title": "الدُّعَاءُ يَوْمَ عَرَفَةَ",
+   "sourceTitle": "الدعاء يوم عرفة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_120_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 234510,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-120",
+   "num": 120,
+   "title": "الذِّكْرُ عِنْدَ المَشْعَرِ الْحَرَامِ",
+   "sourceTitle": "الذكر عند المشعر الحرام",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_121_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 251230,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-121",
+   "num": 121,
+   "title": "التَّكْبِيرُ عِنْدَ رَمْي ِ الْجِمَارِ مَعَ كُلِّ حَصَاةٍ",
+   "sourceTitle": "التكبير عند رمي الجمار مع كل حصاة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_122_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 297330,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-122",
+   "num": 122,
+   "title": "دُعَاءُ التَّعَجُّبِ وَالأَمْرِ السَّارِّ",
+   "sourceTitle": "دعاء التعجب والأمر السار",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_123_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 139296,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-123",
+   "num": 123,
+   "title": "مَا يَفْعَلُ مَنْ أَتَاهُ أَمْرٌ يَسُرُّهُ",
+   "sourceTitle": "ما يفعل من أتاه أمر يسره",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_124_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 182688,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-124",
+   "num": 124,
+   "title": "مَا يَفْعَلُ وَيَقُولُ مَنْ أَحَسَّ وَجَعاً فِي جَسَدِهِ",
+   "sourceTitle": "ما يقول من أحس وجعا في جسده",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_125_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 214758,
+   "match": 0.9
+  },
+  {
+   "chapterId": "h-125",
+   "num": 125,
+   "title": "دُعَاءُ مَنْ خَشِيَ أَنْ يُصِيبَ شَيْئاً بِعَيْنِهِ",
+   "sourceTitle": "دعاء من خشي أن يصيب شيئا بعينه",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_126_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 192492,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-126",
+   "num": 126,
+   "title": "مَا يُقَالُ عِنْدَ الْفَزَعِ",
+   "sourceTitle": "ما يقال عند الفزع",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_127_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 114322,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-127",
+   "num": 127,
+   "title": "مَا يَقُولُ عِنْدَ الذَّبْحِ أَوِ النَّحْرِ",
+   "sourceTitle": "ما يقول عند الذبح أو النحر",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_128_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 158692,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-128",
+   "num": 128,
+   "title": "مَا يَقُولُ لِرَدِّ كَيْدِ مَرَدَةِ الشَّيَاطِينِ",
+   "sourceTitle": "ما يقول لرد كيد مردة الشياطين",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_129_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 399082,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-129",
+   "num": 129,
+   "title": "الاستِغْفَارُ والتَّوبَةُ",
+   "sourceTitle": "الاستغفار و التوبة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_130_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 753492,
+   "match": 0.971
+  },
+  {
+   "chapterId": "h-130",
+   "num": 130,
+   "title": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ، وَالتَّهْلِيلِ، وَالتَّكْبِيرِ",
+   "sourceTitle": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_131_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 2112134,
+   "match": 0.964
+  },
+  {
+   "chapterId": "h-131",
+   "num": 131,
+   "title": "كَيْفَ كَانَ النَّبيُّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - يُسَبِّحُ؟",
+   "sourceTitle": "كيف كان النبي يسبح؟",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_132_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 184406,
+   "match": 1.0
+  },
+  {
+   "chapterId": "h-132",
+   "num": 132,
+   "title": "مِنْ أَنْوَاعِ الْخَيْرِ وَالآدَابِ الْجَامِعَةِ",
+   "sourceTitle": "من أنواع الخير والآداب الجامعة",
+   "url": "https://d1.islamhouse.com/data/ar/ih_sounds/chain_01/Hisn_Almuslim/Hisn_Almuslim_AlDuraihim/ar_133_Hisn_Almuslim_AlDuraihim.mp3",
+   "bytes": 940140,
+   "match": 1.0
+  }
+ ]
+}

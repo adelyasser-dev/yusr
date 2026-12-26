@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-26",
+  "editions": [
+    {
+      "id": "wahidi",
+      "name": "أسباب نزول القرآن",
+      "author": "أبو الحسن علي بن أحمد الواحدي (ت ٤٦٨هـ)",
+      "source": "الموسوعة القرآنية quranpedia.net",
+      "url": "https://quranpedia.net",
+      "version": "2026-12-25",
+      "surahCount": 82,
+      "ayahCount": 564
+    }
+  ]
+}

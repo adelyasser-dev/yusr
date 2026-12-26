@@ -1,0 +1,82 @@
+[
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_align.c.o -c /tmp/kp/android/tasmee/c/src/tsm_align.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_align.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_checker.c.o -c /tmp/kp/android/tasmee/c/src/tsm_checker.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_checker.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_engine.c.o -c /tmp/kp/android/tasmee/c/src/tsm_engine.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_engine.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_fbank.c.o -c /tmp/kp/android/tasmee/c/src/tsm_fbank.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_fbank.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_kernels.c.o -c /tmp/kp/android/tasmee/c/src/tsm_kernels.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_kernels.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_lane.c.o -c /tmp/kp/android/tasmee/c/src/tsm_lane.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_lane.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_locator.c.o -c /tmp/kp/android/tasmee/c/src/tsm_locator.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_locator.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_matcher.c.o -c /tmp/kp/android/tasmee/c/src/tsm_matcher.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_matcher.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_model.c.o -c /tmp/kp/android/tasmee/c/src/tsm_model.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_model.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_recognizer.c.o -c /tmp/kp/android/tasmee/c/src/tsm_recognizer.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_recognizer.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_script.c.o -c /tmp/kp/android/tasmee/c/src/tsm_script.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_script.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_session.c.o -c /tmp/kp/android/tasmee/c/src/tsm_session.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_session.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_spans.c.o -c /tmp/kp/android/tasmee/c/src/tsm_spans.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_spans.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_str.c.o -c /tmp/kp/android/tasmee/c/src/tsm_str.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_str.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tmp/kp/android/tasmee/c/src/tsm_text.c.o -c /tmp/kp/android/tasmee/c/src/tsm_text.c",
+  "file": "/tmp/kp/android/tasmee/c/src/tsm_text.c"
+},
+{
+  "directory": "/tmp/kp/android/tasmee/.cxx/RelWithDebInfo/h5c6f4q5/x86_64",
+  "command": "/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-none-linux-android24 --sysroot=/tmp/android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_DEFAULT_SOURCE -Dtasmee_EXPORTS -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/include -I/tmp/kp/android/tasmee/src/main/cpp/../../../c/src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC -Wall -Wextra -ffp-contract=off -fvisibility=hidden -ffunction-sections -fdata-sections -std=gnu11 -o CMakeFiles/tasmee.dir/tasmee_jni.c.o -c /tmp/kp/android/tasmee/src/main/cpp/tasmee_jni.c",
+  "file": "/tmp/kp/android/tasmee/src/main/cpp/tasmee_jni.c"
+}
+]

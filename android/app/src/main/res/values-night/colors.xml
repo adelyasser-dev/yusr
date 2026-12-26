@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- نفس الألوان في الوضع الداكن: الكارت اللي التطبيق بيشحنه من الأول. -->
+    <color name="widget_card">#E60A1A12</color>
+    <color name="widget_stroke">#33C9A84C</color>
+    <color name="widget_gold">#C9A84C</color>
+    <color name="widget_gold_light">#E8C96A</color>
+    <color name="widget_text">#B9CFC1</color>
+    <color name="widget_muted">#7E9A8C</color>
+    <color name="widget_dim">#8BA898</color>
+    <color name="widget_on_gold">#0A1A12</color>
+    <color name="widget_pill">#1A3828</color>
+    <color name="widget_track">#1FC9A84C</color>
+    <color name="widget_warn">#E0A63A</color>
+</resources>

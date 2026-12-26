@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+
+    <!-- خانة صلاة واحدة في ودجت المواقيت: الاسم والوقت في سطر واحد. -->
+    <style name="PrayerChip">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:fontFamily">@font/ibm_plex_regular</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:textColor">#7E9A8C</item>
+        <!-- سطرين: اسم الصلاة والوقت في شريحة ضيقة (٩sp، خُمس عرض الودجت)
+             مابيدخلوش في سطر واحد عند أقل عرض ٢٥٠dp، فبنخلي اللاحقة (ص/م)
+             تنزل سطر بدل ما تتقص. -->
+        <item name="android:maxLines">2</item>
+    </style>
+</resources>

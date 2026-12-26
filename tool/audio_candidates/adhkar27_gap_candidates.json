@@ -1,0 +1,16 @@
+{
+  "chapter": 27,
+  "file": "ar_028_Hisn_Almuslim_AlDuraihim.mp3 (chapter 27 in app numbering)",
+  "method": "Whisper small transcript of the intact IslamHouse file, aligned to the chapter text with a 3-word anchor per dhikr and boundaries taken from the reader's own announcement («ويقول» or a spoken number) before the first matched word. These are the nine items that the earlier >=0.88 coverage pass produced no candidate for. NOT human-listened, and NOT verified: on the six device-approved rows this same method puts the end within 0.30 s but the start 0.6-1.3 s early, so expect the start here to need about two +0.5 s nudges.",
+  "ranges": [
+    {"itemId": "hisn/h-027/1", "variant": "both", "startMs": 12640, "endMs": 74360, "cover": 0.85, "extraWords": 11},
+    {"itemId": "hisn/h-027/6", "variant": "both", "startMs": 281260, "endMs": 306480, "cover": 0.85, "extraWords": 3},
+    {"itemId": "hisn/h-027/10", "variant": "both", "startMs": 368680, "endMs": 405740, "cover": 0.76, "extraWords": 8},
+    {"itemId": "hisn/h-027/15", "variant": "both", "startMs": 488020, "endMs": 510060, "cover": 0.96, "extraWords": 2},
+    {"itemId": "hisn/h-027/17", "variant": "both", "startMs": 537400, "endMs": 543400, "cover": 0.80, "extraWords": 1},
+    {"itemId": "hisn/h-027/21", "variant": "both", "startMs": 601560, "endMs": 613560, "cover": 0.73, "extraWords": 3},
+    {"itemId": "hisn/h-027/22", "variant": "both", "startMs": 615940, "endMs": 623680, "cover": 0.62, "extraWords": 3},
+    {"itemId": "hisn/h-027/23", "variant": "both", "startMs": 625390, "endMs": 635420, "cover": 0.75, "extraWords": 2},
+    {"itemId": "hisn/h-027/24", "variant": "both", "startMs": 638140, "endMs": 645440, "cover": 0.88, "extraWords": 1}
+  ]
+}
