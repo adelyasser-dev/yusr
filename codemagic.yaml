@@ -7,7 +7,7 @@ workflows:
     max_build_duration: 60
     environment:
       flutter: 3.29.3
-      xcode: latest
+      xcode: 16.2
       cocoapods: default
     cache:
       cache_paths:
