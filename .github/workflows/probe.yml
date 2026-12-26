@@ -1,0 +1,14 @@
+name: runner probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo linux-ok
+  mac13:
+    runs-on: macos-13
+    steps:
+      - run: echo mac13-ok
